@@ -1,0 +1,207 @@
+{
+  "binary": "human_dual_rig.bin",
+  "attributes": {
+    "position": {
+      "offset": 0,
+      "count": 38040,
+      "itemSize": 3,
+      "dtype": "float32"
+    },
+    "normal": {
+      "offset": 152160,
+      "count": 38040,
+      "itemSize": 3,
+      "dtype": "float32"
+    },
+    "index": {
+      "offset": 304320,
+      "count": 76068,
+      "itemSize": 1,
+      "dtype": "uint32"
+    },
+    "skinIndex": {
+      "offset": 608592,
+      "count": 50720,
+      "itemSize": 4,
+      "dtype": "uint16"
+    },
+    "skinWeight": {
+      "offset": 710032,
+      "count": 50720,
+      "itemSize": 4,
+      "dtype": "float32"
+    },
+    "color": {
+      "offset": 912912,
+      "count": 38040,
+      "itemSize": 3,
+      "dtype": "float32"
+    }
+  },
+  "bones": [
+    {
+      "name": "torso",
+      "parent": -1,
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "world_position": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "left_upper",
+      "parent": 0,
+      "position": [
+        0.24,
+        1.3446863696100086,
+        0.0
+      ],
+      "world_position": [
+        0.24,
+        1.3446863696100086,
+        0.0
+      ]
+    },
+    {
+      "name": "left_forearm",
+      "parent": 1,
+      "position": [
+        0.0,
+        -0.33000000000000007,
+        0.0
+      ],
+      "world_position": [
+        0.24,
+        1.0146863696100086,
+        0.0
+      ]
+    },
+    {
+      "name": "left_hand",
+      "parent": 2,
+      "position": [
+        0.0,
+        -0.09907642449848009,
+        0.2618852078842885
+      ],
+      "world_position": [
+        0.24,
+        0.9156099451115285,
+        0.2618852078842885
+      ]
+    },
+    {
+      "name": "right_upper",
+      "parent": 0,
+      "position": [
+        -0.24,
+        1.3446863696100086,
+        0.0
+      ],
+      "world_position": [
+        -0.24,
+        1.3446863696100086,
+        0.0
+      ]
+    },
+    {
+      "name": "right_forearm",
+      "parent": 4,
+      "position": [
+        0.0,
+        -0.33000000000000007,
+        0.0
+      ],
+      "world_position": [
+        -0.24,
+        1.0146863696100086,
+        0.0
+      ]
+    },
+    {
+      "name": "right_hand",
+      "parent": 5,
+      "position": [
+        0.0,
+        -0.09907642449848009,
+        0.2618852078842885
+      ],
+      "world_position": [
+        -0.24,
+        0.9156099451115285,
+        0.2618852078842885
+      ]
+    }
+  ],
+  "landmarks": {
+    "Left": {
+      "shoulder": [
+        0.24,
+        1.3446863696100086,
+        0.0
+      ],
+      "elbow": [
+        0.24,
+        1.0146863696100086,
+        0.0
+      ],
+      "wrist": [
+        0.24,
+        0.9156099451115285,
+        0.2618852078842885
+      ],
+      "upper_direction": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "fore_direction": [
+        0.0,
+        -0.3538443732088574,
+        0.9353043138724587
+      ]
+    },
+    "Right": {
+      "shoulder": [
+        -0.24,
+        1.3446863696100086,
+        0.0
+      ],
+      "elbow": [
+        -0.24,
+        1.0146863696100086,
+        0.0
+      ],
+      "wrist": [
+        -0.24,
+        0.9156099451115285,
+        0.2618852078842885
+      ],
+      "upper_direction": [
+        -0.0,
+        -1.0,
+        0.0
+      ],
+      "fore_direction": [
+        -0.0,
+        -0.3538443732088574,
+        0.9353043138724587
+      ]
+    }
+  },
+  "rest_elbow_deg": 69.2773646984571,
+  "units": "metres",
+  "coordinate_system": "X left, Y up, Z front",
+  "method": "Original skin weights collapsed to torso and upper/forearm/hand, then Loop-subdivided.",
+  "appearance": {
+    "hair": "warm golden blond",
+    "hair_srgb": "#f2cf7b",
+    "body_srgb": "#bccad0",
+    "mask": "Source TEXCOORD_0 hair palette, Loop-subdivided"
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "version": 1,
+  "description": "双臂按关节位置共用现场减阻参数；编码器判向，无重力补偿。",
+  "joints": {
+    "shoulder_1": {
+      "port": 0,
+      "ids": [
+        1,
+        6
+      ],
+      "source_file": "free-drag-can0-id6.json",
+      "source_sha256": "1cbcc3a4134810ff0b13c312374069006ccd3f3572694ede68fd04f20a08b9ac",
+      "model": {
+        "source": "manual_tuning",
+        "valid": false,
+        "gravity": false,
+        "gain": 1,
+        "model_name": "5036_0",
+        "firmware": "0.6.5",
+        "direction_source": "encoder",
+        "fc_positive_nm": 0.2,
+        "fc_negative_nm": 0.2,
+        "viscous_nm_s_rad": 0,
+        "output_cap_nm": 1.2,
+        "slew_nm_s": 4,
+        "fade_start_rpm": 40,
+        "fade_stop_rpm": 60,
+        "breakaway_nm": 0.25,
+        "breakaway_slew_nm_s": 2.5,
+        "interpretation": "现场手感调参，不是辨识测量结果",
+        "breakaway_duration_ms": 100
+      }
+    },
+    "shoulder_2": {
+      "port": 0,
+      "ids": [
+        2,
+        7
+      ],
+      "source_file": "free-drag-can0-id7.json",
+      "source_sha256": "c06149ea754482c8296d96b2b2e98096471c496bc62d966f213b065e1a571d7b",
+      "model": {
+        "source": "manual_tuning",
+        "valid": false,
+        "gravity": false,
+        "gain": 1,
+        "model_name": "5036_0",
+        "firmware": "0.6.5",
+        "direction_source": "encoder",
+        "fc_positive_nm": 0.25,
+        "fc_negative_nm": 0.25,
+        "viscous_nm_s_rad": 0,
+        "output_cap_nm": 1.2,
+        "slew_nm_s": 5,
+        "fade_start_rpm": 40,
+        "fade_stop_rpm": 60,
+        "breakaway_nm": 0.3,
+        "breakaway_slew_nm_s": 2.9999999999999996,
+        "interpretation": "现场手感调参，不是辨识测量结果",
+        "breakaway_duration_ms": 100
+      }
+    },
+    "elbow": {
+      "port": 0,
+      "ids": [
+        3,
+        8
+      ],
+      "source_file": "free-drag-can0-id8.json",
+      "source_sha256": "72be0e5b0595fcf649a3805296ef913bab1e8af641a0eca36a93e34ea61abb1d",
+      "model": {
+        "source": "manual_tuning",
+        "valid": false,
+        "gravity": false,
+        "gain": 1,
+        "model_name": "4530_0",
+        "firmware": "0.6.5",
+        "direction_source": "encoder",
+        "fc_positive_nm": 0.15,
+        "fc_negative_nm": 0.15,
+        "viscous_nm_s_rad": 0,
+        "output_cap_nm": 0.4,
+        "slew_nm_s": 2.9999999999999996,
+        "fade_start_rpm": 60,
+        "fade_stop_rpm": 90,
+        "breakaway_nm": 0.2,
+        "breakaway_slew_nm_s": 2,
+        "interpretation": "现场手感调参，不是辨识测量结果",
+        "breakaway_duration_ms": 100
+      }
+    },
+    "wrist": {
+      "port": 0,
+      "ids": [
+        4,
+        9
+      ],
+      "source_file": "free-drag-can0-id4.json",
+      "source_sha256": "46299f594ae5761cd01408b18458e14a625d79a9474a27ca7151ca4d98f79693",
+      "model": {
+        "source": "manual_tuning",
+        "valid": false,
+        "gravity": false,
+        "gain": 1,
+        "model_name": "3532_0",
+        "firmware": "0.6.6",
+        "direction_source": "encoder",
+        "fc_positive_nm": 0.1,
+        "fc_negative_nm": 0.1,
+        "viscous_nm_s_rad": 0,
+        "output_cap_nm": 0.12,
+        "slew_nm_s": 2,
+        "fade_start_rpm": 60,
+        "fade_stop_rpm": 90,
+        "breakaway_nm": 0.2,
+        "breakaway_slew_nm_s": 2,
+        "interpretation": "现场手感调参，不是辨识测量结果",
+        "breakaway_duration_ms": 100
+      }
+    }
+  }
+}

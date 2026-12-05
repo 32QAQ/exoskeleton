@@ -1,0 +1,844 @@
+{
+  "name": "exoskeleton_180",
+  "rail_total_mm": 180,
+  "rail_travel_mm": 96,
+  "body_dimensions": {
+    "height": 1.75,
+    "half_shoulder_width": 0.24,
+    "upper_arm": 0.33,
+    "forearm": 0.28
+  },
+  "canonical_to_ros": [
+    [
+      0.0,
+      0.0,
+      1.0
+    ],
+    [
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      1.0,
+      0.0
+    ]
+  ],
+  "links": [
+    {
+      "name": "left_mount",
+      "side": "left",
+      "role": "mount",
+      "origin_world_m": [
+        0.016571319752389176,
+        0.19023154328465564,
+        1.3343347799490926
+      ],
+      "visuals": [
+        {
+          "mesh": "meshes_m/left_mount_motor.stl",
+          "color": [
+            0.23,
+            0.26,
+            0.3,
+            1.0
+          ],
+          "triangles": 84162,
+          "kind": "motor"
+        },
+        {
+          "mesh": "meshes_m/left_mount_structure.stl",
+          "color": [
+            0.12,
+            0.34,
+            0.44,
+            1.0
+          ],
+          "triangles": 14250,
+          "kind": "structure"
+        }
+      ]
+    },
+    {
+      "name": "left_shoulder_yoke",
+      "side": "left",
+      "role": "shoulder_yoke",
+      "origin_world_m": [
+        -0.04350000000000026,
+        0.3328000000000012,
+        1.4276863696099964
+      ],
+      "visuals": [
+        {
+          "mesh": "meshes_m/left_shoulder_yoke_motor.stl",
+          "color": [
+            0.23,
+            0.26,
+            0.3,
+            1.0
+          ],
+          "triangles": 78770,
+          "kind": "motor"
+        },
+        {
+          "mesh": "meshes_m/left_shoulder_yoke_structure.stl",
+          "color": [
+            0.12,
+            0.34,
+            0.44,
+            1.0
+          ],
+          "triangles": 4712,
+          "kind": "structure"
+        }
+      ]
+    },
+    {
+      "name": "left_rail",
+      "side": "left",
+      "role": "rail",
+      "origin_world_m": [
+        -4.40619762898109e-16,
+        0.31640000000000224,
+        1.3676863696100086
+      ],
+      "visuals": [
+        {
+          "mesh": "meshes_m/left_rail_guide.stl",
+          "color": [
+            0.1,
+            0.52,
+            0.56,
+            1.0
+          ],
+          "triangles": 7888,
+          "kind": "guide"
+        },
+        {
+          "mesh": "meshes_m/left_rail_motor.stl",
+          "color": [
+            0.23,
+            0.26,
+            0.3,
+            1.0
+          ],
+          "triangles": 5416,
+          "kind": "motor"
+        },
+        {
+          "mesh": "meshes_m/left_rail_stop.stl",
+          "color": [
+            0.24,
+            0.29,
+            0.34,
+            1.0
+          ],
+          "triangles": 684,
+          "kind": "stop"
+        }
+      ]
+    },
+    {
+      "name": "left_upper_arm",
+      "side": "left",
+      "role": "upper_arm",
+      "origin_world_m": [
+        -5.394971105829738e-16,
+        0.31540000000000035,
+        1.2911863696100085
+      ],
+      "visuals": [
+        {
+          "mesh": "meshes_m/left_upper_arm_cuff.stl",
+          "color": [
+            0.91,
+            0.58,
+            0.25,
+            1.0
+          ],
+          "triangles": 4154,
+          "kind": "cuff"
+        },
+        {
+          "mesh": "meshes_m/left_upper_arm_motor.stl",
+          "color": [
+            0.23,
+            0.26,
+            0.3,
+            1.0
+          ],
+          "triangles": 35436,
+          "kind": "motor"
+        },
+        {
+          "mesh": "meshes_m/left_upper_arm_slider.stl",
+          "color": [
+            0.96,
+            0.52,
+            0.12,
+            1.0
+          ],
+          "triangles": 780,
+          "kind": "slider"
+        },
+        {
+          "mesh": "meshes_m/left_upper_arm_structure.stl",
+          "color": [
+            0.12,
+            0.34,
+            0.44,
+            1.0
+          ],
+          "triangles": 7846,
+          "kind": "structure"
+        }
+      ]
+    },
+    {
+      "name": "left_forearm",
+      "side": "left",
+      "role": "forearm",
+      "origin_world_m": [
+        3.469446951953614e-18,
+        0.3533999999999996,
+        1.0171863696100085
+      ],
+      "visuals": [
+        {
+          "mesh": "meshes_m/left_forearm_motor.stl",
+          "color": [
+            0.23,
+            0.26,
+            0.3,
+            1.0
+          ],
+          "triangles": 65238,
+          "kind": "motor"
+        },
+        {
+          "mesh": "meshes_m/left_forearm_structure.stl",
+          "color": [
+            0.12,
+            0.34,
+            0.44,
+            1.0
+          ],
+          "triangles": 12080,
+          "kind": "structure"
+        }
+      ]
+    },
+    {
+      "name": "left_hand",
+      "side": "left",
+      "role": "hand",
+      "origin_world_m": [
+        0.23510390243912005,
+        0.340347421850683,
+        0.9347909620609194
+      ],
+      "visuals": [
+        {
+          "mesh": "meshes_m/left_hand_motor.stl",
+          "color": [
+            0.23,
+            0.26,
+            0.3,
+            1.0
+          ],
+          "triangles": 3546,
+          "kind": "motor"
+        },
+        {
+          "mesh": "meshes_m/left_hand_structure.stl",
+          "color": [
+            0.12,
+            0.34,
+            0.44,
+            1.0
+          ],
+          "triangles": 4748,
+          "kind": "structure"
+        }
+      ]
+    },
+    {
+      "name": "right_mount",
+      "side": "right",
+      "role": "mount",
+      "origin_world_m": [
+        0.016571319752389176,
+        -0.19023154328465564,
+        1.3343347799490926
+      ],
+      "visuals": [
+        {
+          "mesh": "meshes_m/right_mount_motor.stl",
+          "color": [
+            0.23,
+            0.26,
+            0.3,
+            1.0
+          ],
+          "triangles": 84162,
+          "kind": "motor"
+        },
+        {
+          "mesh": "meshes_m/right_mount_structure.stl",
+          "color": [
+            0.12,
+            0.34,
+            0.44,
+            1.0
+          ],
+          "triangles": 14250,
+          "kind": "structure"
+        }
+      ]
+    },
+    {
+      "name": "right_shoulder_yoke",
+      "side": "right",
+      "role": "shoulder_yoke",
+      "origin_world_m": [
+        -0.04350000000000026,
+        -0.3328000000000012,
+        1.4276863696099964
+      ],
+      "visuals": [
+        {
+          "mesh": "meshes_m/right_shoulder_yoke_motor.stl",
+          "color": [
+            0.23,
+            0.26,
+            0.3,
+            1.0
+          ],
+          "triangles": 78770,
+          "kind": "motor"
+        },
+        {
+          "mesh": "meshes_m/right_shoulder_yoke_structure.stl",
+          "color": [
+            0.12,
+            0.34,
+            0.44,
+            1.0
+          ],
+          "triangles": 4712,
+          "kind": "structure"
+        }
+      ]
+    },
+    {
+      "name": "right_rail",
+      "side": "right",
+      "role": "rail",
+      "origin_world_m": [
+        -4.40619762898109e-16,
+        -0.31640000000000224,
+        1.3676863696100086
+      ],
+      "visuals": [
+        {
+          "mesh": "meshes_m/right_rail_guide.stl",
+          "color": [
+            0.1,
+            0.52,
+            0.56,
+            1.0
+          ],
+          "triangles": 7888,
+          "kind": "guide"
+        },
+        {
+          "mesh": "meshes_m/right_rail_motor.stl",
+          "color": [
+            0.23,
+            0.26,
+            0.3,
+            1.0
+          ],
+          "triangles": 5416,
+          "kind": "motor"
+        },
+        {
+          "mesh": "meshes_m/right_rail_stop.stl",
+          "color": [
+            0.24,
+            0.29,
+            0.34,
+            1.0
+          ],
+          "triangles": 684,
+          "kind": "stop"
+        }
+      ]
+    },
+    {
+      "name": "right_upper_arm",
+      "side": "right",
+      "role": "upper_arm",
+      "origin_world_m": [
+        -5.394971105829738e-16,
+        -0.31540000000000035,
+        1.2911863696100085
+      ],
+      "visuals": [
+        {
+          "mesh": "meshes_m/right_upper_arm_cuff.stl",
+          "color": [
+            0.91,
+            0.58,
+            0.25,
+            1.0
+          ],
+          "triangles": 4154,
+          "kind": "cuff"
+        },
+        {
+          "mesh": "meshes_m/right_upper_arm_motor.stl",
+          "color": [
+            0.23,
+            0.26,
+            0.3,
+            1.0
+          ],
+          "triangles": 35436,
+          "kind": "motor"
+        },
+        {
+          "mesh": "meshes_m/right_upper_arm_slider.stl",
+          "color": [
+            0.96,
+            0.52,
+            0.12,
+            1.0
+          ],
+          "triangles": 780,
+          "kind": "slider"
+        },
+        {
+          "mesh": "meshes_m/right_upper_arm_structure.stl",
+          "color": [
+            0.12,
+            0.34,
+            0.44,
+            1.0
+          ],
+          "triangles": 7846,
+          "kind": "structure"
+        }
+      ]
+    },
+    {
+      "name": "right_forearm",
+      "side": "right",
+      "role": "forearm",
+      "origin_world_m": [
+        3.469446951953614e-18,
+        -0.3533999999999996,
+        1.0171863696100085
+      ],
+      "visuals": [
+        {
+          "mesh": "meshes_m/right_forearm_motor.stl",
+          "color": [
+            0.23,
+            0.26,
+            0.3,
+            1.0
+          ],
+          "triangles": 65238,
+          "kind": "motor"
+        },
+        {
+          "mesh": "meshes_m/right_forearm_structure.stl",
+          "color": [
+            0.12,
+            0.34,
+            0.44,
+            1.0
+          ],
+          "triangles": 12080,
+          "kind": "structure"
+        }
+      ]
+    },
+    {
+      "name": "right_hand",
+      "side": "right",
+      "role": "hand",
+      "origin_world_m": [
+        0.23510390243912005,
+        -0.340347421850683,
+        0.9347909620609194
+      ],
+      "visuals": [
+        {
+          "mesh": "meshes_m/right_hand_motor.stl",
+          "color": [
+            0.23,
+            0.26,
+            0.3,
+            1.0
+          ],
+          "triangles": 3546,
+          "kind": "motor"
+        },
+        {
+          "mesh": "meshes_m/right_hand_structure.stl",
+          "color": [
+            0.12,
+            0.34,
+            0.44,
+            1.0
+          ],
+          "triangles": 4748,
+          "kind": "structure"
+        }
+      ]
+    }
+  ],
+  "joints": [
+    {
+      "name": "left_mount_fixed",
+      "parent": "base_link",
+      "child": "left_mount",
+      "type": "fixed",
+      "origin_xyz": [
+        0.016571319752389176,
+        0.19023154328465564,
+        1.3343347799490926
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "left_shoulder_1",
+      "parent": "left_mount",
+      "child": "left_shoulder_yoke",
+      "type": "continuous",
+      "origin_xyz": [
+        -0.06007131975238944,
+        0.14256845671534557,
+        0.09335158966090384
+      ],
+      "axis": [
+        -1.0,
+        -1.0440809576011584e-16,
+        3.0652150965471166e-15
+      ]
+    },
+    {
+      "name": "left_shoulder_2",
+      "parent": "left_shoulder_yoke",
+      "child": "left_rail",
+      "type": "continuous",
+      "origin_xyz": [
+        0.04349999999999982,
+        -0.01639999999999897,
+        -0.05999999999998784
+      ],
+      "axis": [
+        1.3360690853499486e-16,
+        1.0,
+        2.329360945613571e-16
+      ]
+    },
+    {
+      "name": "left_slide",
+      "parent": "left_rail",
+      "child": "left_upper_arm",
+      "type": "prismatic",
+      "origin_xyz": [
+        -9.887734768486485e-17,
+        -0.0010000000000018883,
+        -0.07650000000000001
+      ],
+      "axis": [
+        -7.029573687673162e-15,
+        1.2237838898158375e-16,
+        -1.0
+      ],
+      "lower": -0.036,
+      "upper": 0.06,
+      "effort": 0.0,
+      "velocity": 0.0
+    },
+    {
+      "name": "left_elbow",
+      "parent": "left_upper_arm",
+      "child": "left_forearm",
+      "type": "continuous",
+      "origin_xyz": [
+        5.429665575349275e-16,
+        0.03799999999999926,
+        -0.274
+      ],
+      "axis": [
+        2.438993855275915e-16,
+        -1.0,
+        -6.841859845185582e-16
+      ]
+    },
+    {
+      "name": "left_wrist",
+      "parent": "left_forearm",
+      "child": "left_hand",
+      "type": "continuous",
+      "origin_xyz": [
+        0.23510390243912005,
+        -0.013052578149316596,
+        -0.08239540754908914
+      ],
+      "axis": [
+        -0.029738954593412175,
+        -0.9964619352757295,
+        -0.07860792661200981
+      ]
+    },
+    {
+      "name": "right_mount_fixed",
+      "parent": "base_link",
+      "child": "right_mount",
+      "type": "fixed",
+      "origin_xyz": [
+        0.016571319752389176,
+        -0.19023154328465564,
+        1.3343347799490926
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "right_shoulder_1",
+      "parent": "right_mount",
+      "child": "right_shoulder_yoke",
+      "type": "continuous",
+      "origin_xyz": [
+        -0.06007131975238944,
+        -0.14256845671534557,
+        0.09335158966090384
+      ],
+      "axis": [
+        1.0,
+        -1.0440809576011584e-16,
+        -3.0652150965471166e-15
+      ]
+    },
+    {
+      "name": "right_shoulder_2",
+      "parent": "right_shoulder_yoke",
+      "child": "right_rail",
+      "type": "continuous",
+      "origin_xyz": [
+        0.04349999999999982,
+        0.01639999999999897,
+        -0.05999999999998784
+      ],
+      "axis": [
+        -1.3360690853499486e-16,
+        1.0,
+        -2.329360945613571e-16
+      ]
+    },
+    {
+      "name": "right_slide",
+      "parent": "right_rail",
+      "child": "right_upper_arm",
+      "type": "prismatic",
+      "origin_xyz": [
+        -9.887734768486485e-17,
+        0.0010000000000018883,
+        -0.07650000000000001
+      ],
+      "axis": [
+        -7.029573687673162e-15,
+        -1.2237838898158375e-16,
+        -1.0
+      ],
+      "lower": -0.036,
+      "upper": 0.06,
+      "effort": 0.0,
+      "velocity": 0.0
+    },
+    {
+      "name": "right_elbow",
+      "parent": "right_upper_arm",
+      "child": "right_forearm",
+      "type": "continuous",
+      "origin_xyz": [
+        5.429665575349275e-16,
+        -0.03799999999999926,
+        -0.274
+      ],
+      "axis": [
+        -2.438993855275915e-16,
+        -1.0,
+        6.841859845185582e-16
+      ]
+    },
+    {
+      "name": "right_wrist",
+      "parent": "right_forearm",
+      "child": "right_hand",
+      "type": "continuous",
+      "origin_xyz": [
+        0.23510390243912005,
+        0.013052578149316596,
+        -0.08239540754908914
+      ],
+      "axis": [
+        0.029738954593412175,
+        -0.9964619352757295,
+        0.07860792661200981
+      ]
+    }
+  ],
+  "dual_human_landmarks": {
+    "Left": {
+      "shoulder": [
+        0.24,
+        1.3446863696100086,
+        0.0
+      ],
+      "elbow": [
+        0.24,
+        1.0146863696100086,
+        0.0
+      ],
+      "wrist": [
+        0.24,
+        0.9156099451115285,
+        0.2618852078842885
+      ],
+      "upper_direction": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "fore_direction": [
+        0.0,
+        -0.3538443732088574,
+        0.9353043138724587
+      ]
+    },
+    "Right": {
+      "shoulder": [
+        -0.24,
+        1.3446863696100086,
+        0.0
+      ],
+      "elbow": [
+        -0.24,
+        1.0146863696100086,
+        0.0
+      ],
+      "wrist": [
+        -0.24,
+        0.9156099451115285,
+        0.2618852078842885
+      ],
+      "upper_direction": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "fore_direction": [
+        0.0,
+        -0.3538443732088574,
+        0.9353043138724587
+      ]
+    }
+  },
+  "max_mesh_bounds_export_error_m": 1.4692544958450071e-08,
+  "joint_axis_evidence": [
+    {
+      "motor": "HTDW-5022-02-DNE-1",
+      "output_component": "HTDW-5022-02-DNE-1/5036-02-二级8速比输出盘-非键槽-1.2-1",
+      "shaft_center_canonical_m": [
+        0.3328000000000012,
+        1.4276863696099964,
+        -0.04350000000000026
+      ],
+      "shaft_axis_canonical": [
+        -1.0440809576011584e-16,
+        3.0652150965471166e-15,
+        -1.0
+      ],
+      "geometry_identical_to_mate_evidence": true,
+      "old_mate": "同心1",
+      "source_sha256": "de3dec3e3b1ba6b2b94850806b3916783b736c57dccde1cbd24c259f2daaaf27"
+    },
+    {
+      "motor": "HTDW-5022-02-DNE-3",
+      "output_component": "HTDW-5022-02-DNE-3/5036-02-二级8速比输出盘-非键槽-1.2-1",
+      "shaft_center_canonical_m": [
+        0.31640000000000224,
+        1.3676863696100086,
+        -4.40619762898109e-16
+      ],
+      "shaft_axis_canonical": [
+        1.0,
+        2.329360945613571e-16,
+        1.3360690853499486e-16
+      ],
+      "geometry_identical_to_mate_evidence": true,
+      "old_mate": "同心2",
+      "source_sha256": "de3dec3e3b1ba6b2b94850806b3916783b736c57dccde1cbd24c259f2daaaf27"
+    },
+    {
+      "motor": "HTDW-4530-02-DNE-1",
+      "output_component": "HTDW-4530-02-DNE-1/4438-输出盘-2.0-1",
+      "shaft_center_canonical_m": [
+        0.3533999999999996,
+        1.0171863696100085,
+        3.469446951953614e-18
+      ],
+      "shaft_axis_canonical": [
+        -1.0,
+        -6.841859845185582e-16,
+        2.438993855275915e-16
+      ],
+      "geometry_identical_to_mate_evidence": true,
+      "old_mate": "同心15",
+      "source_sha256": "7301d77d22762973a2ef67b7270ea517cf0a34e41fdc97d985d3c3800c15355e"
+    },
+    {
+      "motor": "HTDW-3532-02-DNE-3",
+      "output_component": "HTDW-3532-02-DNE-3/3536-32二级8速比输出盘-1.3-1",
+      "shaft_center_canonical_m": [
+        0.340347421850683,
+        0.9347909620609194,
+        0.23510390243912005
+      ],
+      "shaft_axis_canonical": [
+        -0.9964619352757295,
+        -0.07860792661200981,
+        -0.029738954593412175
+      ],
+      "geometry_identical_to_mate_evidence": true,
+      "old_mate": "同心21",
+      "source_sha256": "8ef2c56fe96b0a480a5a402d9ca9749756fe878bb6d02acfbcb2e0460a5c3887"
+    }
+  ],
+  "physical_joint_limits_known": false,
+  "dynamics_ready": false,
+  "assumptions": [
+    "Four motor axes per arm; single-motor wrist selected.",
+    "Virtual rigid wearer attachments connect the separated upper-arm, elbow and wrist modules.",
+    "Right arm is a geometric mirror; axial vectors reflect with determinant sign.",
+    "The slider moves the downstream worn-chain abstraction; the human preview is a static reference.",
+    "Motor internal transmission components are lumped into stator/output groups; no gear simulation.",
+    "Prismatic effort=0 and velocity=0 are non-actuating placeholders, not measured ratings.",
+    "No physical rotary limits, inertias, soft-tissue model, or full-motion collision certification."
+  ]
+}

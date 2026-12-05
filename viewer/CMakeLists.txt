@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 3.8)
+project(exoskeleton_180_description)
+find_package(ament_cmake REQUIRED)
+install(DIRECTORY meshes_m urdf launch config DESTINATION share/${PROJECT_NAME})
+ament_package()

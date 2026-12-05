@@ -1,0 +1,13 @@
+[Unit]
+Description=RDK native CAN with verified HighTorque timing
+After=sys-subsystem-net-devices-can0.device
+Requires=sys-subsystem-net-devices-can0.device
+Before=hightorque-rdk-console.service
+
+[Service]
+Type=oneshot
+ExecStart=/bin/sh /home/sunrise/HighTorqueConsole_RDK/deploy/can-up.sh
+RemainAfterExit=yes
+
+[Install]
+WantedBy=multi-user.target

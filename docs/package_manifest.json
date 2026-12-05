@@ -1,0 +1,1420 @@
+{
+  "date": "2026-12-06",
+  "files": [
+    {
+      "file": ".gitattributes",
+      "bytes": 177,
+      "sha256": "dbd848fa0d42ae021a70f14b14d8c79fee230a3de12c4c5bf039713d20216801"
+    },
+    {
+      "file": ".gitignore",
+      "bytes": 231,
+      "sha256": "dbf45c781524e9d7ed12aeebe9705cabd1636c38329a97ec7533bf5b4446bb93"
+    },
+    {
+      "file": "LICENSE",
+      "bytes": 1063,
+      "sha256": "3ddee5d852a00a4533353b88758b01128738501f9131458a7f1f545ddfd90c0e"
+    },
+    {
+      "file": "README.md",
+      "bytes": 7961,
+      "sha256": "7cf677e7b509992a08e9f18f7c493222e79c1d192dd5772306063fd63cefc428"
+    },
+    {
+      "file": "THIRD_PARTY_NOTICES.md",
+      "bytes": 840,
+      "sha256": "b39cb0cfa374856d0dcf67b9bb4655d1c1aeed535deca22c174f3643f44fc6ba"
+    },
+    {
+      "file": "cad/native_180mm/180mm_原生装配预览.png",
+      "bytes": 232360,
+      "sha256": "8fcb57316ad21544bb872bcef07a2d6927a62cab1e137179e2729a6ca44b06f6"
+    },
+    {
+      "file": "cad/native_180mm/SolidWorks_180mm/180_01_电机导轨180mm_独立实体.SLDPRT",
+      "bytes": 112857,
+      "sha256": "0efdf6b7f35dbf9c235db5d7d39fb089940b197563b64a33e7c3691ca7797b13"
+    },
+    {
+      "file": "cad/native_180mm/SolidWorks_180mm/180_02_自由滑块_R3.SLDPRT",
+      "bytes": 153386,
+      "sha256": "63c000e05d1bf0fb053d79f4df588f2123ba5abed680b36bf470cae4e3e77bf0"
+    },
+    {
+      "file": "cad/native_180mm/SolidWorks_180mm/180_03_可拆限位_R3.SLDPRT",
+      "bytes": 111297,
+      "sha256": "5bb52ef26bbb2c5487a6fc81e47f7a85c1904aec0424f515a195ea2e60c1ccce"
+    },
+    {
+      "file": "cad/native_180mm/SolidWorks_180mm/180_04_横置绑带座_R3.SLDPRT",
+      "bytes": 294128,
+      "sha256": "990233a7fde700b6b4d034a08e193818e0caec3383d1448887d986349127d00e"
+    },
+    {
+      "file": "cad/native_180mm/SolidWorks_180mm/180_2内齿44382.0.SLDPRT",
+      "bytes": 470892,
+      "sha256": "829c1ae124c7663e0714a7c5dfbc15aa39b243f78bda432524eb5b143a6362a4"
+    },
+    {
+      "file": "cad/native_180mm/SolidWorks_180mm/180_303742.0.SLDPRT",
+      "bytes": 45268,
+      "sha256": "11203930a0433fc995459fdcaa8dd850c638dfd42a68c9527c04a70fa328c59c"
+    },
+    {
+      "file": "cad/native_180mm/SolidWorks_180mm/180_35-44-5橡胶密封型-6707 2rs.SLDPRT",
+      "bytes": 48302,
+      "sha256": "39fa230636d6e077c5e621d48a80ab9b074005a4789562a91f7c8c7baef63e35"
+    },
+    {
+      "file": "cad/native_180mm/SolidWorks_180mm/180_3536-25-32-4-6705 2rs1.3.SLDPRT",
+      "bytes": 45923,
+      "sha256": "1f8065d4171a45f7d832530739e59c05339d32954e2d4294750daf1605bcfa1b"
+    },
+    {
+      "file": "cad/native_180mm/SolidWorks_180mm/180_3536-32一级4速比内齿-1.3.SLDPRT",
+      "bytes": 451426,
+      "sha256": "51c7deb871fc00fe52eba812d0ff00161ebea6e015f1c92b5f498923b5896b22"
+    },
+    {
+      "file": "cad/native_180mm/SolidWorks_180mm/180_3536-32二级8速比内齿-1.3.SLDPRT",
+      "bytes": 735112,
+      "sha256": "31c7df4dd50e0ff389690af11fe19e98c7d0707b2d3985a3d833438390f8908b"
+    },
+    {
+      "file": "cad/native_180mm/SolidWorks_180mm/180_3536-32二级8速比输出盘-1.3.SLDPRT",
+      "bytes": 57385,
+      "sha256": "8ef2c56fe96b0a480a5a402d9ca9749756fe878bb6d02acfbcb2e0460a5c3887"
+    },
+    {
+      "file": "cad/native_180mm/SolidWorks_180mm/180_3536-外壳-1.3.SLDPRT",
+      "bytes": 139968,
+      "sha256": "03d244360da56fe83fa13dab59674a8768242e94f7fe8aae3a7883fe684e736b"
+    },
+    {
+      "file": "cad/native_180mm/SolidWorks_180mm/180_3536-电机盖-1.3.SLDPRT",
+      "bytes": 99772,
+      "sha256": "6019805c7acb973879d2ba5923cfc7250ba27b9b5a19cf8c676815ee6c785974"
+    },
+    {
+      "file": "cad/native_180mm/SolidWorks_180mm/180_3536-轴承座-1.3.SLDPRT",
+      "bytes": 142722,
+      "sha256": "da47957aa716971ee2f025a77b4b475f10f0851c3a91651b0bd36555c4a5925f"
+    },
+    {
+      "file": "cad/native_180mm/SolidWorks_180mm/180_3536输出销1.3_35.5.SLDPRT",
+      "bytes": 42613,
+      "sha256": "e5bdf08199a388d29fda77df8ef867760887a07992a27c19e0a07034a7c0de11"
+    },
+    {
+      "file": "cad/native_180mm/SolidWorks_180mm/180_3D_双编-5047-V2.0.0418_2025-04-18.SLDPRT",
+      "bytes": 679287,
+      "sha256": "241f4412905a60326678fb21747c4ed7c423072ea5263f44482bd1dc5dd3938d"
+    },
+    {
+      "file": "cad/native_180mm/SolidWorks_180mm/180_4438-正装轴承座09102.0.SLDPRT",
+      "bytes": 93730,
+      "sha256": "e4448bf978056a96303de5413bbb9f443cc2e205017902d517b3b48dbb03a625"
+    },
+    {
+      "file": "cad/native_180mm/SolidWorks_180mm/180_4438-电机盖-国产方案.SLDPRT",
+      "bytes": 127390,
+      "sha256": "1bb536da7243bdc9272fdfa835e5568517f8d80ea7cedd26d2a85ec2ca34151d"
+    },
+    {
+      "file": "cad/native_180mm/SolidWorks_180mm/180_4438-输出盘-2.0.SLDPRT",
+      "bytes": 121018,
+      "sha256": "7301d77d22762973a2ef67b7270ea517cf0a34e41fdc97d985d3c3800c15355e"
+    },
+    {
+      "file": "cad/native_180mm/SolidWorks_180mm/180_4438外壳03192.0.SLDPRT",
+      "bytes": 155912,
+      "sha256": "9d51f4ac71573848eba649332e85b8b047dd25be9da3951fff36db02eae60fae"
+    },
+    {
+      "file": "cad/native_180mm/SolidWorks_180mm/180_4438输出编码器销2.0_35.5.SLDPRT",
+      "bytes": 43460,
+      "sha256": "4a7585630bf4e039645040f299311883cf621adf2dd239f0d25f965fe7111954"
+    },
+    {
+      "file": "cad/native_180mm/SolidWorks_180mm/180_5036-02-2行星轮销.SLDPRT",
+      "bytes": 45789,
+      "sha256": "b9089c3f80a2e719c9f6f8d06363ec2076b99f7d7d55d36c5127c421b2bb3bc7"
+    },
+    {
+      "file": "cad/native_180mm/SolidWorks_180mm/180_5036-02-二级8速比输出盘-非键槽-1.2.SLDPRT",
+      "bytes": 87125,
+      "sha256": "de3dec3e3b1ba6b2b94850806b3916783b736c57dccde1cbd24c259f2daaaf27"
+    },
+    {
+      "file": "cad/native_180mm/SolidWorks_180mm/180_5036-02-外壳-1.1.SLDPRT",
+      "bytes": 156429,
+      "sha256": "035e39b080a0a73a0bb403d65174e323d5016a0fcc62a3e44dc768b8b8625a49"
+    },
+    {
+      "file": "cad/native_180mm/SolidWorks_180mm/180_5036-02-正装轴承座-1.1.SLDPRT",
+      "bytes": 89842,
+      "sha256": "30100dd25cddcf15b13b286a12b0d84bcb93152231d3827cea90e95cf5ba55e6"
+    },
+    {
+      "file": "cad/native_180mm/SolidWorks_180mm/180_5036-02-电机盖-1.1.SLDPRT",
+      "bytes": 141385,
+      "sha256": "545ec2fc790627cac44888f59d3fd2edb0954c1d0064b40a5632c0440dc399d7"
+    },
+    {
+      "file": "cad/native_180mm/SolidWorks_180mm/180_5047-编码器销-2.0.SLDPRT",
+      "bytes": 44879,
+      "sha256": "aca6d9ccfb978c29f651c6ea2d7d668dae0830a4119a236bf3e4863bd7e0e874"
+    },
+    {
+      "file": "cad/native_180mm/SolidWorks_180mm/180_HTDW-3532-02-DNE.SLDASM",
+      "bytes": 31095,
+      "sha256": "892dee3aeeddf45434d11156a9aa26f8d4938515617e2baef48a3e061eda65ef"
+    },
+    {
+      "file": "cad/native_180mm/SolidWorks_180mm/180_HTDW-4530-02-DNE.SLDASM",
+      "bytes": 80692,
+      "sha256": "2a2d0dc36cb35baa9d6d0cc6a90ed77a587d45fc58e6c0fc305acfe942229661"
+    },
+    {
+      "file": "cad/native_180mm/SolidWorks_180mm/180_HTDW-5022-02-DNE.SLDASM",
+      "bytes": 31505,
+      "sha256": "3e61773a6fecf5957d5f56687450ee19ba3d6b3c097045fc3c745b0a2154698f"
+    },
+    {
+      "file": "cad/native_180mm/SolidWorks_180mm/180_M2.5-10-3.7杯头螺丝.SLDPRT",
+      "bytes": 52985,
+      "sha256": "26ddf25c06557a5b961183757598172652ddde86fe29342bf577053e80c84098"
+    },
+    {
+      "file": "cad/native_180mm/SolidWorks_180mm/180_M3×14.SLDPRT",
+      "bytes": 164307,
+      "sha256": "fbecd23cc38a7169e92b575f9dc2d4ad73aedc4b7923a7c70f92ce1c8dbfc785"
+    },
+    {
+      "file": "cad/native_180mm/SolidWorks_180mm/180_hexagon socket head cap screws gb_GB_FASTENER_SCREWS_HSHCS M2.5X8-N.SLDPRT",
+      "bytes": 52192,
+      "sha256": "3770dea8f59830e243e136c3e9dad8e4609b47f42f178cf17f4ee736c67cbfca"
+    },
+    {
+      "file": "cad/native_180mm/SolidWorks_180mm/180_m2-10-3十字沉头螺丝.SLDPRT",
+      "bytes": 49110,
+      "sha256": "e5e250d7365c60a12f37c9810d629df9868ab9ee5cdeb134b601d8f20811209e"
+    },
+    {
+      "file": "cad/native_180mm/SolidWorks_180mm/180_m2-4-3十字沉头螺丝.SLDPRT",
+      "bytes": 51456,
+      "sha256": "7d8e6c9eef53cf7a7e5108d825d13ce54be21063bfad2d91389cc72dfe95be9c"
+    },
+    {
+      "file": "cad/native_180mm/SolidWorks_180mm/180_m2-8-3.2杯头螺丝.SLDPRT",
+      "bytes": 50637,
+      "sha256": "dec2f27de5fa3db6f1cb041411a5cf6cafd5656e8130cd5b2c73b326cbb2de6e"
+    },
+    {
+      "file": "cad/native_180mm/SolidWorks_180mm/180_m3-6-4杯头螺丝.SLDPRT",
+      "bytes": 53313,
+      "sha256": "af2e4e39eef741f7c800e0a2d52b0db360ebc85bb2d80c508f9275cb614663ab"
+    },
+    {
+      "file": "cad/native_180mm/SolidWorks_180mm/180_人体参考_240_330_280.SLDPRT",
+      "bytes": 1675999,
+      "sha256": "f2a77c1c57d4ac13181dc9b3d92fcd21c6b5c3bb74402a0550cf799b93fab675"
+    },
+    {
+      "file": "cad/native_180mm/SolidWorks_180mm/180_打印件-电机连接支架J1J2.SLDPRT",
+      "bytes": 307074,
+      "sha256": "6bf7133e8b40e3814315f001f320c74092a83d671ce2ea955bde77d822b0db15"
+    },
+    {
+      "file": "cad/native_180mm/SolidWorks_180mm/180_打印件-肘部连杆.SLDPRT",
+      "bytes": 271009,
+      "sha256": "86e6d886982650f2f3506b03aaa604559920c8d8a2bcc2f7e6750b713b4eab00"
+    },
+    {
+      "file": "cad/native_180mm/SolidWorks_180mm/180_打印件-肩部连杆_独立实体.SLDPRT",
+      "bytes": 146775,
+      "sha256": "98993806afd2efa5c32a71ff593e61d4152829d59f6bdf5c93321dd108379348"
+    },
+    {
+      "file": "cad/native_180mm/SolidWorks_180mm/180_打印件-连接件-肩外翻连接件.SLDPRT",
+      "bytes": 357648,
+      "sha256": "c63a76398da29e52320ba8e9dfb29bb26016bae9dbc33440f0eff52b5b129f9d"
+    },
+    {
+      "file": "cad/native_180mm/SolidWorks_180mm/180_打印件-连杆板-肩部.SLDPRT",
+      "bytes": 277728,
+      "sha256": "3607553bea3ed2a81677e06461565ffa06981370965d6b96714e9758f92ce518"
+    },
+    {
+      "file": "cad/native_180mm/SolidWorks_180mm/180_肩套_250内腔清理_独立实体.SLDPRT",
+      "bytes": 511136,
+      "sha256": "26fde348964d01b5403a87ca66f5cc7c7dd3914f4d9040ff312642d3feb458d7"
+    },
+    {
+      "file": "cad/native_180mm/SolidWorks_180mm/180_肩部固定.SLDPRT",
+      "bytes": 293236,
+      "sha256": "785380ef07b4bd433e8944819faf07be240bb5821bea806df6890deef1962c60"
+    },
+    {
+      "file": "cad/native_180mm/SolidWorks_180mm/180_肩部固定带2.SLDPRT",
+      "bytes": 265419,
+      "sha256": "a6115a3dbd6d3b901db9e2febc1ecccce6fca58b0ed1bc26ad17dfab2bc91ea6"
+    },
+    {
+      "file": "cad/native_180mm/SolidWorks_180mm/180_腕关节解耦-V2.0.SLDPRT",
+      "bytes": 266824,
+      "sha256": "0f25efb6e1c9f33d8b18def622882df90e69840d5ab322ebf3a48410f40d8ea7"
+    },
+    {
+      "file": "cad/native_180mm/SolidWorks_180mm/180_腕部固定带1.SLDPRT",
+      "bytes": 161627,
+      "sha256": "d4716c6caca912ab901f824b6d50247a2e0a0b164ac7f96072022a7043fc88a5"
+    },
+    {
+      "file": "cad/native_180mm/SolidWorks_180mm/180_腕部连杆1.SLDPRT",
+      "bytes": 306812,
+      "sha256": "5263c65cd66db414127efa1096f83d6fcc9438de807506d254cb84719a7fecf1"
+    },
+    {
+      "file": "cad/native_180mm/SolidWorks_180mm/180mm_外骨骼佩戴总装.SLDASM",
+      "bytes": 2414451,
+      "sha256": "c00ef9e2161075decc0c159f88925c6a73700b3562176d8d37e7344282223ffe"
+    },
+    {
+      "file": "cad/native_180mm/人体模型许可.txt",
+      "bytes": 7048,
+      "sha256": "2f976aeae6ab25f75a68b01189b58e9be68baac37f1bad7ca34621a82084d835"
+    },
+    {
+      "file": "cad/native_180mm/先看我_打开说明.txt",
+      "bytes": 1622,
+      "sha256": "73da96a0eca1b9ad057b8da8a2396151abc4eb50e0672cafd40b50eaf217dceb"
+    },
+    {
+      "file": "cad/native_180mm/文件引用及尺寸校验.json",
+      "bytes": 4503,
+      "sha256": "847069dfebcfea16df18a06634d5d0f6a1538f8eee1a1c14281bdf6e95b3039f"
+    },
+    {
+      "file": "cad/native_180mm/文件清单.json",
+      "bytes": 9795,
+      "sha256": "f922e0c53a70fade3ab2043c6daeb9914210c8c46e05557208aab09b439b3631"
+    },
+    {
+      "file": "cad/print_180mm/01_电机导轨_总长180mm.stl",
+      "bytes": 394484,
+      "sha256": "28f936cff88f8599d232f6e4d9911c6112518710b8ebf42f5d419875f39428fe"
+    },
+    {
+      "file": "cad/print_180mm/02_自由滑块_槽口朝上.stl",
+      "bytes": 198284,
+      "sha256": "3f7377f670c64534282d72e17cf64e895e614b9bfa9089dfac1be194ed47b42d"
+    },
+    {
+      "file": "cad/print_180mm/03_可拆下限位挡块.stl",
+      "bytes": 159484,
+      "sha256": "3d4a0ef2c7f43e17167b889f501222656b62492a28ef69339f1f77a91e47c8d5"
+    },
+    {
+      "file": "cad/print_180mm/04_横置绑带座_安装面朝下.stl",
+      "bytes": 2702584,
+      "sha256": "c9ac1a1ecf5f14ecc550c1acea4f5fc9332c1eb9c71c5008f0c8914636d59261"
+    },
+    {
+      "file": "cad/print_180mm/打印说明.md",
+      "bytes": 1560,
+      "sha256": "cc7dd9177f1d56774c57fe0a5a675b87d66610398d1db04f301c7ba122d5e5f5"
+    },
+    {
+      "file": "cad/print_180mm/校验与源实体/rail_180.step",
+      "bytes": 206438,
+      "sha256": "135be7b17be82725f0fce09389efcc38b614f7e4d81ed148116740c33cde24db"
+    },
+    {
+      "file": "cad/print_180mm/校验与源实体/尺寸及网格校验.json",
+      "bytes": 7550,
+      "sha256": "c8cad37e180ede76ee8d3491abcf6f2b2929e8b6fde7f462bb9588886b7dfd39"
+    },
+    {
+      "file": "controller/.gitignore",
+      "bytes": 62,
+      "sha256": "b0ebccc6fc9ec2a3a091a685f6830071a2766b6a40de288375fa5b706b9c4db2"
+    },
+    {
+      "file": "controller/README_RDK.md",
+      "bytes": 11175,
+      "sha256": "cfdf4296e645d0846beb0cedf5ec27447606a41306ff8a0738cff2012410d9eb"
+    },
+    {
+      "file": "controller/URDF三维联动说明.md",
+      "bytes": 12047,
+      "sha256": "cbcbf5071f48fa0b2374ff9f5f5a4518974e0dd6407301ed594363e6db662e0d"
+    },
+    {
+      "file": "controller/WiFi连接说明.md",
+      "bytes": 2823,
+      "sha256": "8ec7b6a08c826340a27e97c41e0b42c79237fc9389657b18f696d449bd697405"
+    },
+    {
+      "file": "controller/agent.py",
+      "bytes": 23504,
+      "sha256": "d22b01891e92cd565e5e21e2a99a15c618f41ecefba057211ba6f405030977ab"
+    },
+    {
+      "file": "controller/arm_preparation.py",
+      "bytes": 12709,
+      "sha256": "652957ae72f91624a7ed079a8a4ed2b6d693df83bfd5a513f0c0295d63dc9fcb"
+    },
+    {
+      "file": "controller/config/free-drag-presets.json",
+      "bytes": 3648,
+      "sha256": "b9318d1b0fa604cdd51d34d5a91a0e91a724a6e36b0e6b31a39b611cbf176ad6"
+    },
+    {
+      "file": "controller/config/left_arm.json",
+      "bytes": 2389,
+      "sha256": "66cfa56f5d396258622a8b81875c0259c31ebc6dfa8776d742eef7ec8ac5a79e"
+    },
+    {
+      "file": "controller/config/visualization.json",
+      "bytes": 2458,
+      "sha256": "5a2b02e1f0c3d23f7e53f49593c100525a9935421a9b7cd949a729123b1412e6"
+    },
+    {
+      "file": "controller/deploy/can-up.sh",
+      "bytes": 1353,
+      "sha256": "3aa40a08d4329b168b2d5f3a8b068405bfc2c96e3070e1c861e52efa0e73b94b"
+    },
+    {
+      "file": "controller/deploy/hightorque-rdk-can.service",
+      "bytes": 348,
+      "sha256": "8f502dcc4e6b9a3072ad7b2b2eb17c1f9bf6b5cbe3cbf0e2ec7f1a5a6539fdfc"
+    },
+    {
+      "file": "controller/deploy/hightorque-rdk-console.service",
+      "bytes": 524,
+      "sha256": "4facbdd7564a1a52d07586b4e6b3075892d0e15fd552cea83ba4f07b27e952ba"
+    },
+    {
+      "file": "controller/deploy/install.sh",
+      "bytes": 967,
+      "sha256": "d14eae70f403dc00d385897ee6618d6be128689b573e570eafe39887d906bda7"
+    },
+    {
+      "file": "controller/deploy/rdk-motor-console.desktop",
+      "bytes": 246,
+      "sha256": "9e4d9812ffcc3dd263e324491328ceaa8f499f3a1eda83e56d01a967aa59d75f"
+    },
+    {
+      "file": "controller/deploy/rdk.env",
+      "bytes": 51,
+      "sha256": "363fc5be91d048fdd5261e316e55c54adff4f3733d077ead1e3738bfc5b79b98"
+    },
+    {
+      "file": "controller/drag_presets.py",
+      "bytes": 1543,
+      "sha256": "aff377a97ce5dc61c24355975a442df585636ee0a3f5c62917f96a79b5a68d2a"
+    },
+    {
+      "file": "controller/free_drag.py",
+      "bytes": 34103,
+      "sha256": "f427c0f44a0b9b961478423edb612ae62d2bf3f4f0c35bd4ccb682b465d4688f"
+    },
+    {
+      "file": "controller/game_feedback.py",
+      "bytes": 8965,
+      "sha256": "15f36c317e9f39f139e12c6780af9d267c7bf715426b30b1400e370c98571090"
+    },
+    {
+      "file": "controller/impedance.py",
+      "bytes": 677,
+      "sha256": "af1d3cf3fd36cc2d4ac26a9f7f65c57411b08f83dd547f1753adf544feae4489"
+    },
+    {
+      "file": "controller/motion.py",
+      "bytes": 19677,
+      "sha256": "578eaa806aa3265554e820c6b9a04c363e4a7d98f6fba826da3ec5cc1c4bcc59"
+    },
+    {
+      "file": "controller/motor_profiles.py",
+      "bytes": 1307,
+      "sha256": "f288ffed1fa1a0dca8aab61ccce837cf57528a2afd16556b0e1a02efb7654a3e"
+    },
+    {
+      "file": "controller/native/collision.h",
+      "bytes": 934,
+      "sha256": "bbb3c5e03abb7dfeab8d46d4ba617ca2aaa13e299402f99007c7dba95f10f872"
+    },
+    {
+      "file": "controller/native/collision_test.cpp",
+      "bytes": 740,
+      "sha256": "176e8ebbc6bf7a079fbb5988ec9be68f12524e5a9634eefa42b0df4dabe0caaa"
+    },
+    {
+      "file": "controller/native/drag_rt.cpp",
+      "bytes": 17249,
+      "sha256": "fb59a98bc7c69218c41d30ff30f854b80765d10e919af205c8eef6eac21a0eb4"
+    },
+    {
+      "file": "controller/native/game_rt.cpp",
+      "bytes": 11194,
+      "sha256": "a0e778aebb33a673f2ff73e867430049ca41cb7951f5cae6afd613866bd35b38"
+    },
+    {
+      "file": "controller/native_drag.py",
+      "bytes": 3553,
+      "sha256": "ddb8315b09776cbac46761a57ac77582edd1e3bc1f33eded9a534eb85f50f114"
+    },
+    {
+      "file": "controller/protocol.py",
+      "bytes": 9497,
+      "sha256": "3be29203c80b263a584c81b08759cfb6b598f94885def88004b9a566b2e2140e"
+    },
+    {
+      "file": "controller/rdk_local.py",
+      "bytes": 2517,
+      "sha256": "c37492cab940b5fa6a54e48d2397c2ac8a119cc1ba742a74f27318ac39b21833"
+    },
+    {
+      "file": "controller/rdk_transport.py",
+      "bytes": 13961,
+      "sha256": "9060bf20114d0c59be3b4af6f911cf91a48af33a472ae08678dd75d2acfab1e6"
+    },
+    {
+      "file": "controller/requirements.txt",
+      "bytes": 87,
+      "sha256": "7e98ab1efc8b56b212902e443877cb1989d5a73829d2c7d67da238a4dfec48d2"
+    },
+    {
+      "file": "controller/server.py",
+      "bytes": 19184,
+      "sha256": "b47e59b4f3d903cb38c72ecfbfc9625e445013946347984ffaff9bb34c32a4bf"
+    },
+    {
+      "file": "controller/simulator.py",
+      "bytes": 5858,
+      "sha256": "a1fb7c37048b651fb20f8b045ac4fb588f9f725b25f368c47e92bbca1c04bc93"
+    },
+    {
+      "file": "controller/static/app.js",
+      "bytes": 33534,
+      "sha256": "63635dbf7acf8a9383e12cc68bc7bfd6317579faefa2be7d778edc8ebd0c492d"
+    },
+    {
+      "file": "controller/static/favicon.svg",
+      "bytes": 193,
+      "sha256": "510d0b261559984c2702c9c8c82abeff8d2b4c7f6439d7309a323c0bfd47bf51"
+    },
+    {
+      "file": "controller/static/free_drag.js",
+      "bytes": 8083,
+      "sha256": "f6afe1456bd9e4d7efc0762f89ef20ad3737e4caf0bca51b465d37376c004d31"
+    },
+    {
+      "file": "controller/static/impedance.js",
+      "bytes": 6041,
+      "sha256": "5318d57d5ba6557ba5a31e68254852e5fa7fc436a47de44c554c65ac819627b0"
+    },
+    {
+      "file": "controller/static/index.html",
+      "bytes": 21578,
+      "sha256": "14cfeece02cf13800116a8b397775d140e9e1835cf879b61ecb20435b5d363c3"
+    },
+    {
+      "file": "controller/static/joints.js",
+      "bytes": 2500,
+      "sha256": "a9ed2d2d32a58348b737135fdf3abe3f6c6f87fe8f2ea57249c7c9f79f70d83d"
+    },
+    {
+      "file": "controller/static/robot/arm-scope.mjs",
+      "bytes": 653,
+      "sha256": "5dfa7cfebae9d7bd8f25142c978051626e2a19d5250da35c36670c36654892d0"
+    },
+    {
+      "file": "controller/static/robot/dual_arm_180.urdf",
+      "bytes": 20349,
+      "sha256": "9b5bd965f17bdde8d07d9ccc378009172a82f5bed04b72a8cd0e693a5fa6d2ef"
+    },
+    {
+      "file": "controller/static/robot/follow-mapping.mjs",
+      "bytes": 833,
+      "sha256": "0c6e62ed9e043b74bd1e3f8ae6f2f364e47fbdfd7503f958ffa686b5ff4e485a"
+    },
+    {
+      "file": "controller/static/robot/index.html",
+      "bytes": 6240,
+      "sha256": "6180eab6cd81fb495488d049cb6611d6cbe86d4dc97b1a3e48743fae3f606dc4"
+    },
+    {
+      "file": "controller/static/robot/live-drag.mjs",
+      "bytes": 3907,
+      "sha256": "9ddbf2eac790aece47835f35faf7a3ca47b121e1a4adec2c8e1567c14b16fba8"
+    },
+    {
+      "file": "controller/static/robot/live-state.mjs",
+      "bytes": 2480,
+      "sha256": "ba07e4b29b29b894cd48d63a8a0284f1cc8c0ffbca686dc6dc1408dfa6f1b490"
+    },
+    {
+      "file": "controller/static/robot/live-ui.mjs",
+      "bytes": 13545,
+      "sha256": "e7beee1660755c8f332a000a8e0626e06c528f48b24828ffd0ba913bea76fea1"
+    },
+    {
+      "file": "controller/static/robot/meshes_m/left_forearm_motor.stl",
+      "bytes": 3261984,
+      "sha256": "d428e1f278a47f829bcb5ccf7e20ddb6afc367f9328f67415e7508b7ed047206"
+    },
+    {
+      "file": "controller/static/robot/meshes_m/left_forearm_structure.stl",
+      "bytes": 604084,
+      "sha256": "d1fb868374b4b0aa3238cc22fe69c7b626b76d63cbd5869420fd9c718349a9a2"
+    },
+    {
+      "file": "controller/static/robot/meshes_m/left_hand_motor.stl",
+      "bytes": 177384,
+      "sha256": "38dd21d97be66438552a1c0c3a43b5eb1964265d45f743ab21c092bf35599452"
+    },
+    {
+      "file": "controller/static/robot/meshes_m/left_hand_structure.stl",
+      "bytes": 237484,
+      "sha256": "64f97b38fdf0e92435b02ea02d69a6ef14934931ab35b90cfd632dcf38a0c2a7"
+    },
+    {
+      "file": "controller/static/robot/meshes_m/left_mount_motor.stl",
+      "bytes": 4208184,
+      "sha256": "3daedfe1e19d0bdd4b1ce1df1028f297b4c9c169b7dcb3b511cff0be9347a4e2"
+    },
+    {
+      "file": "controller/static/robot/meshes_m/left_mount_structure.stl",
+      "bytes": 712584,
+      "sha256": "af12b9f2d7c44e522295303bfe0f52aa81a76811edeb4966d2fee90da3b3f1d7"
+    },
+    {
+      "file": "controller/static/robot/meshes_m/left_rail_guide.stl",
+      "bytes": 394484,
+      "sha256": "2d7b5487e1f0d124d7e43001e39171398b0ce32a0a1ce73c8ce4ffe4e2297288"
+    },
+    {
+      "file": "controller/static/robot/meshes_m/left_rail_motor.stl",
+      "bytes": 270884,
+      "sha256": "4b96500bfa328f9cd62355847ae9dce79d927c14a7786ab60f05f9e903986017"
+    },
+    {
+      "file": "controller/static/robot/meshes_m/left_rail_stop.stl",
+      "bytes": 34284,
+      "sha256": "5078673f082bd08cc317c9a20d49f1490cbc1b74a9b58e3126289bc6ccc2659a"
+    },
+    {
+      "file": "controller/static/robot/meshes_m/left_shoulder_yoke_motor.stl",
+      "bytes": 3938584,
+      "sha256": "dbd904352e567940339ead03871cbfb82648c08f70ec46809f4cfc17c7489c5e"
+    },
+    {
+      "file": "controller/static/robot/meshes_m/left_shoulder_yoke_structure.stl",
+      "bytes": 235684,
+      "sha256": "289098347ce8e5a2f2e9bc891ce476e024b3255e32f45cc423ff51512dcf56a5"
+    },
+    {
+      "file": "controller/static/robot/meshes_m/left_upper_arm_cuff.stl",
+      "bytes": 207784,
+      "sha256": "681c8a1721fc051a42b95e5f3e3a67ef808b4fa8ecf54bc53832d1fd66dbe238"
+    },
+    {
+      "file": "controller/static/robot/meshes_m/left_upper_arm_motor.stl",
+      "bytes": 1771884,
+      "sha256": "0f1280e6b893e9b0d8d7b5b02db8309e7624f1aa077e693f055078a4688d7466"
+    },
+    {
+      "file": "controller/static/robot/meshes_m/left_upper_arm_slider.stl",
+      "bytes": 39084,
+      "sha256": "bd71bb85513d151fc4572d77934ee012506c98022415c5b6ead02f13117d2ebe"
+    },
+    {
+      "file": "controller/static/robot/meshes_m/left_upper_arm_structure.stl",
+      "bytes": 392384,
+      "sha256": "2a0e662731a9428a421db15b4b0e722f1c84d4db43e3a5a4cc88ce9e09ce521f"
+    },
+    {
+      "file": "controller/static/robot/meshes_m/right_forearm_motor.stl",
+      "bytes": 3261984,
+      "sha256": "815828239a5c37cd73012ee88a3a06bbdd7b123f7bee2bfa70a7ea1c75f7ac08"
+    },
+    {
+      "file": "controller/static/robot/meshes_m/right_forearm_structure.stl",
+      "bytes": 604084,
+      "sha256": "7eb703f338aa8b3b038109fd2b0525c711a230a8db71a645b1e490fabb4c2b5e"
+    },
+    {
+      "file": "controller/static/robot/meshes_m/right_hand_motor.stl",
+      "bytes": 177384,
+      "sha256": "88550804c0512a61e02c1a667170aae55c9e3192a131f035c452f4b52dcd3615"
+    },
+    {
+      "file": "controller/static/robot/meshes_m/right_hand_structure.stl",
+      "bytes": 237484,
+      "sha256": "42f575782037146114c6c74180596955373d58a186d6b7220f97e187817f6c4f"
+    },
+    {
+      "file": "controller/static/robot/meshes_m/right_mount_motor.stl",
+      "bytes": 4208184,
+      "sha256": "cc4650af6abb773f5c662a0c5488783a076b122735e247927768a040ffc137c9"
+    },
+    {
+      "file": "controller/static/robot/meshes_m/right_mount_structure.stl",
+      "bytes": 712584,
+      "sha256": "5d1fcf9831fc11f8ea1a4103abe3af849ed0585b5b18eb4e78f308b7b4b26428"
+    },
+    {
+      "file": "controller/static/robot/meshes_m/right_rail_guide.stl",
+      "bytes": 394484,
+      "sha256": "ef2bfc61a39b8499fdf7afb20ba6e7eb6f659457377ad16c7e5e87f745480f72"
+    },
+    {
+      "file": "controller/static/robot/meshes_m/right_rail_motor.stl",
+      "bytes": 270884,
+      "sha256": "24a73ae60278b677d6fcb9cc47274c26d9d96a1603bc50a8744a69995ebb0eca"
+    },
+    {
+      "file": "controller/static/robot/meshes_m/right_rail_stop.stl",
+      "bytes": 34284,
+      "sha256": "c847b56d3f0d37f5480ee75daedfb8f0043c415776b33648ee15bf6a81054294"
+    },
+    {
+      "file": "controller/static/robot/meshes_m/right_shoulder_yoke_motor.stl",
+      "bytes": 3938584,
+      "sha256": "ffee3dbb866108f2b92da2ed2b8cdac0a9bce54c106f0b22e46e539d57b43435"
+    },
+    {
+      "file": "controller/static/robot/meshes_m/right_shoulder_yoke_structure.stl",
+      "bytes": 235684,
+      "sha256": "0ca52cb395ecc7065fa9d8b1088257b2da91ccd293480034737e2141f86d7b8a"
+    },
+    {
+      "file": "controller/static/robot/meshes_m/right_upper_arm_cuff.stl",
+      "bytes": 207784,
+      "sha256": "6acdeb87a93fe774178e5f2c820698a3d4ffd5052892dcf3737aab887271c747"
+    },
+    {
+      "file": "controller/static/robot/meshes_m/right_upper_arm_motor.stl",
+      "bytes": 1771884,
+      "sha256": "2746104fd3929a63ae2c0d60bf13df091e69def109919a6083ba7948be1aae12"
+    },
+    {
+      "file": "controller/static/robot/meshes_m/right_upper_arm_slider.stl",
+      "bytes": 39084,
+      "sha256": "d2ad0d689375f11ee48cf0a538c7b8ce86d7dadc062eabe48b66baf0774891db"
+    },
+    {
+      "file": "controller/static/robot/meshes_m/right_upper_arm_structure.stl",
+      "bytes": 392384,
+      "sha256": "a68c1836d31f73eb987a14a80850137d7723790d2e8157582073daebd1662bbd"
+    },
+    {
+      "file": "controller/static/robot/preview/HUMAN_LICENSE.txt",
+      "bytes": 7048,
+      "sha256": "2f976aeae6ab25f75a68b01189b58e9be68baac37f1bad7ca34621a82084d835"
+    },
+    {
+      "file": "controller/static/robot/preview/human_dual_rig.bin",
+      "bytes": 1065072,
+      "sha256": "d893f9d9084e56362a81db179ed6f8f4d5f14f7185822493ce21c8a0cbbd62d6"
+    },
+    {
+      "file": "controller/static/robot/preview/human_dual_rig.json",
+      "bytes": 3937,
+      "sha256": "2d51578a2ec1d2b2a1bf4e04dcfb913b85ccb5a9a130d831d981360720f70a55"
+    },
+    {
+      "file": "controller/static/robot/preview/human_single_rig.bin",
+      "bytes": 1060536,
+      "sha256": "19612608123af4e9653bd29ae6aa294f4222b2d13d6a9acf03da0a9a20cfce6e"
+    },
+    {
+      "file": "controller/static/robot/preview/human_single_rig.json",
+      "bytes": 3939,
+      "sha256": "78e3709801d05283fef43f2593417d20d7ee445259a8d18cc89568502dee4b9d"
+    },
+    {
+      "file": "controller/static/robot/robot.css",
+      "bytes": 5498,
+      "sha256": "e52ba823ce9a4d54833543300bd5710cc9101ea52cf1d5db3ff2935806a340bd"
+    },
+    {
+      "file": "controller/static/robot/single_arm_180.urdf",
+      "bytes": 10356,
+      "sha256": "cc2dad6875be705d6f99033f54e10355da128c1d223374881bccf4990ae0cee8"
+    },
+    {
+      "file": "controller/static/robot/vendor/LICENSE",
+      "bytes": 1081,
+      "sha256": "bfe119ea4fd413f5f7ca3fcd63adb0c4a073ed39daa2fe7d3e6b769e21272601"
+    },
+    {
+      "file": "controller/static/robot/vendor/STLLoader.js",
+      "bytes": 11148,
+      "sha256": "60faf9078caadf7d51494af91106d7451217badbfdc78fa2a8ae84fb38ac779a"
+    },
+    {
+      "file": "controller/static/robot/vendor/controls/OrbitControls.js",
+      "bytes": 40570,
+      "sha256": "37f5034754867a67013af622d5f27026c0cfdad6dff0be78f29994bb34dbb4ab"
+    },
+    {
+      "file": "controller/static/robot/vendor/loaders/GLTFLoader.js",
+      "bytes": 114883,
+      "sha256": "a2d45c28c56774cc789b99154e914c34db3197f9ea2b89fee27600cc2509b14f"
+    },
+    {
+      "file": "controller/static/robot/vendor/three.core.js",
+      "bytes": 1405971,
+      "sha256": "03fb6e9fa08628385a9096948593251ae473239c7039496d7c280cba73d84631"
+    },
+    {
+      "file": "controller/static/robot/vendor/three.module.js",
+      "bytes": 626071,
+      "sha256": "1bb0b770bac5da2b59b21aa5fff4c547eeb864d4e408e4c36fbc6ced1dce0e9e"
+    },
+    {
+      "file": "controller/static/robot/vendor/utils/BufferGeometryUtils.js",
+      "bytes": 35539,
+      "sha256": "fda7e946b8e0b5ab39b779206589e7a1079a22eb24efb89d7223e03fdfb1f751"
+    },
+    {
+      "file": "controller/static/robot/viewer.mjs",
+      "bytes": 17560,
+      "sha256": "89d9dd7fee720f8fbfa2eaa5b0c38903ae868afb68f116e2c90de8705e76b073"
+    },
+    {
+      "file": "controller/static/style.css",
+      "bytes": 25384,
+      "sha256": "204ef477647980015eba9f4e9dd1a4db6c93bc05e6a9d92d5690155634ad1507"
+    },
+    {
+      "file": "controller/tests/arm_scope.test.mjs",
+      "bytes": 1215,
+      "sha256": "f379822bfec85ce7445aa887d72671d6d168e557212be9b5d0af67e6f9534dd8"
+    },
+    {
+      "file": "controller/tests/fixtures/id8-recoil.json",
+      "bytes": 3244,
+      "sha256": "ebc0833035d8a8356fab0621787f02639dea6f66fa906dd197b99969899fb0fb"
+    },
+    {
+      "file": "controller/tests/free_drag_ui.test.cjs",
+      "bytes": 4015,
+      "sha256": "04b4d062dd8d0c173f1632845971c0f440ee3a5b7f402b9d694574d8ac5bdb51"
+    },
+    {
+      "file": "controller/tests/live_drag.test.mjs",
+      "bytes": 3338,
+      "sha256": "e53d5c41c8c0ab87ae7c9c3b182121d7e87d75b46b930168a0e4b8b878960711"
+    },
+    {
+      "file": "controller/tests/live_pose.test.mjs",
+      "bytes": 4028,
+      "sha256": "beb618d3752eb82f962e84d0ef299069f0cee8867f62a1a8a8822a511a74d370"
+    },
+    {
+      "file": "controller/tests/pose_calibration_ui.test.mjs",
+      "bytes": 7289,
+      "sha256": "4fb820aec793f921e00130fd406e1d68b4474782f5c1a070aaefe34d63bd7d3b"
+    },
+    {
+      "file": "controller/tests/test_arm_preparation.py",
+      "bytes": 9605,
+      "sha256": "a1c4e376c119abcae9d4793abc009d1d3c14d19969a20571d0fad3a6c1e4fdbd"
+    },
+    {
+      "file": "controller/tests/test_can_recovery.py",
+      "bytes": 13482,
+      "sha256": "e0ab42b11ae3357b69013c6274603e314331fde1def7d1246150aa9b9082a59b"
+    },
+    {
+      "file": "controller/tests/test_config.py",
+      "bytes": 4427,
+      "sha256": "92b0464cf5f691578a9a909f485e80767a1b3f2eeffc511e21b1ee12f0e32352"
+    },
+    {
+      "file": "controller/tests/test_free_drag.py",
+      "bytes": 16898,
+      "sha256": "3b9a3284a6bb76ce5feeb126dda6b97a13945664ed54f8e9d739a1c3a408a10d"
+    },
+    {
+      "file": "controller/tests/test_game_feedback.py",
+      "bytes": 3993,
+      "sha256": "5259734c7e04a92cea2232ee4c09b601449f4d2191107427c193a2f756d5c6f5"
+    },
+    {
+      "file": "controller/tests/test_game_vcan.py",
+      "bytes": 3326,
+      "sha256": "691a51910dba9a81f0f79525f8c2591b93a0db3f972b7c08cf5f124bdb3117dd"
+    },
+    {
+      "file": "controller/tests/test_impedance.py",
+      "bytes": 7548,
+      "sha256": "6aa4bb03aa66c7a1f9805378362db6b5b27b4d59df6f9633f4ee0230b1b807a1"
+    },
+    {
+      "file": "controller/tests/test_live_drag.py",
+      "bytes": 6040,
+      "sha256": "6d482d1311d72b82b90a7d9b986b317011c7a957b68aaa53d446b579ae5b6c97"
+    },
+    {
+      "file": "controller/tests/test_motion.py",
+      "bytes": 9354,
+      "sha256": "9b73070a8b2ce1f0fc735888843d22ecf0b388e1fd26c1d9227cd199e3352742"
+    },
+    {
+      "file": "controller/tests/test_native_drag.py",
+      "bytes": 3377,
+      "sha256": "aac596e8058444ff0d3939359a1f46a1df8c2c7502e593e7f1fadced7b7438f9"
+    },
+    {
+      "file": "controller/tests/test_pose_calibration.py",
+      "bytes": 7297,
+      "sha256": "3f6e98eadd6898a2233d24de65e222bcf8201938febc3065650f27985a9bc404"
+    },
+    {
+      "file": "controller/tests/test_profiles.py",
+      "bytes": 4076,
+      "sha256": "99195b2372aa6cc841113f77cf5b5b4398a91c259a56fb64bb86da5e5e8d6a3b"
+    },
+    {
+      "file": "controller/tests/test_protocol.py",
+      "bytes": 2525,
+      "sha256": "8c681479fe267242fc6f142361551a61f2d5d039f19dc44b661183f2579bc578"
+    },
+    {
+      "file": "controller/tests/test_rdk_http.py",
+      "bytes": 2996,
+      "sha256": "c76962d50da6257c5dd4af2f64dc85ee83ecd5b331ab5a535ebb8898903c4af3"
+    },
+    {
+      "file": "controller/tests/test_rdk_transport.py",
+      "bytes": 4602,
+      "sha256": "9e13cf86c018f10be45a7d99c7bed0939952b56c06c40126e11dee6bcde320d7"
+    },
+    {
+      "file": "controller/tests/test_rdk_vcan.py",
+      "bytes": 5156,
+      "sha256": "f4a7c88695ff8c89d9ebb354faf22c24be02ab998963b5b7af6e6be728ee003d"
+    },
+    {
+      "file": "controller/tests/test_rest_jitter.py",
+      "bytes": 3896,
+      "sha256": "9417f0083d11279d51b87167c7f1f640cf5125880ebd8dce1d57b04acf994fed"
+    },
+    {
+      "file": "controller/tests/test_snapshot_time.py",
+      "bytes": 1124,
+      "sha256": "62d4eaff9dd15e7eb697c2e885b6fd500be77c341c1f46ec62fa096e80de0b57"
+    },
+    {
+      "file": "controller/tests/test_static.py",
+      "bytes": 920,
+      "sha256": "2bdd6d1d79a393359c01dc4ed2c4abb3f2da088e6be8bde78ebde0546aa4a14e"
+    },
+    {
+      "file": "controller/tests/test_visualization.py",
+      "bytes": 4450,
+      "sha256": "7f5661be04bcd4a77dcc326a8e511621166952a9e78ccab260dbf3d711d40071"
+    },
+    {
+      "file": "controller/tools/joint_log.py",
+      "bytes": 4682,
+      "sha256": "386085560345b53a96e1ec131a1d4f4a0609efe3fbfc5d17e3c5a0f6bf841e47"
+    },
+    {
+      "file": "controller/verification/native_mit_reference.py",
+      "bytes": 2513,
+      "sha256": "1af4bb0324512c3f52b3cc1b6b7321a1fd6e54ad249c9d0ac0819a383e3d525e"
+    },
+    {
+      "file": "controller/verification/simulate_free_drag.py",
+      "bytes": 4057,
+      "sha256": "3d35620b7e0a32d8de4c463db3c1faed55c1cb6491ae9b74bc6d60d67aa824af"
+    },
+    {
+      "file": "controller/visualization.py",
+      "bytes": 11418,
+      "sha256": "685014eac7d5651a1929b98a21b5d40bd8f2a1441b92fde8240a79b2b63f33ec"
+    },
+    {
+      "file": "controller/使用说明.md",
+      "bytes": 17331,
+      "sha256": "f9f2c3a2826ca03aafa81a1790bc1f119927f1202b99ab57467d2bd42405dea3"
+    },
+    {
+      "file": "controller/左臂关节准备与游戏接入.md",
+      "bytes": 7787,
+      "sha256": "d05f44cbe07d8af2d938fd41bb8a1181b7830062f050b1a0525d28c1326e8e59"
+    },
+    {
+      "file": "controller/打开RDK工作台-WiFi.cmd",
+      "bytes": 805,
+      "sha256": "b10192c3a7293d5ba12ac866534b54715f4f9b9ba122100bd98c71690f10f0b0"
+    },
+    {
+      "file": "controller/打开RDK工作台.cmd",
+      "bytes": 122,
+      "sha256": "a342dee7dad0b327f17d83b6939fb80d3b297cff60129fc94e93b74951429b37"
+    },
+    {
+      "file": "controller/打开RDK工作台.ps1",
+      "bytes": 764,
+      "sha256": "2a79497732f03f7a694ccfeba13ef5122f67b6a8ae8ed582d53a403262fd4ac2"
+    },
+    {
+      "file": "docs/packaging-validation.md",
+      "bytes": 1811,
+      "sha256": "38d21f11a105e7ea209edeec5d6bbce44667261df60319066beb03c3299290cd"
+    },
+    {
+      "file": "docs/source_snapshot.json",
+      "bytes": 69063,
+      "sha256": "8e784c5a16698d7c88b3fabed27ce91929912e3d45c506b52539cc49b340022a"
+    },
+    {
+      "file": "pytest.ini",
+      "bytes": 62,
+      "sha256": "9ea0550756ab8d63aef09342df79fb370d2db997d75103ee44699847450eb1f4"
+    },
+    {
+      "file": "tools/model_build_history/README.md",
+      "bytes": 653,
+      "sha256": "817221847ac24e4d4344de6098968ff879e8791114889ab61792275746ad7b3b"
+    },
+    {
+      "file": "tools/model_build_history/build_180_preview_urdf.py",
+      "bytes": 14597,
+      "sha256": "6c8f8b68f2847a3fb5c6b196d7b66e679f21afd1191220806678fdeeb0915380"
+    },
+    {
+      "file": "tools/model_build_history/build_human_follow_rig.py",
+      "bytes": 6018,
+      "sha256": "c92e1ce07598f3736071588779cc7757fe773e00a7c4a414b1d97cf127f68cc4"
+    },
+    {
+      "file": "tools/model_build_history/build_native180_delivery.py",
+      "bytes": 13304,
+      "sha256": "bbcdaffd0d2529780d210565bf4c5343153f25e91fdaaf878ac09c263f90dd35"
+    },
+    {
+      "file": "tools/model_build_history/build_print_180.py",
+      "bytes": 9677,
+      "sha256": "9e2d9fea7cef11474ea23939cba8c1d52d36b5dd0a027fafdfe28ef5bf9adec4"
+    },
+    {
+      "file": "tools/model_build_history/set_platinum_hair.py",
+      "bytes": 3638,
+      "sha256": "e4c0d94bd8f143647f1f2c0d87215407be94895c0faa946b0c0ac0e9921c6999"
+    },
+    {
+      "file": "tools/verify_package.py",
+      "bytes": 2697,
+      "sha256": "093339b841aac4da12f6494d4fdfff1b5232336b243b4512413d40919f1f737b"
+    },
+    {
+      "file": "viewer/CMakeLists.txt",
+      "bytes": 205,
+      "sha256": "0ec44cb2e8fdb0b55e0893f749b56c80058625d5c85369bda16abac589ac92dd"
+    },
+    {
+      "file": "viewer/README.md",
+      "bytes": 8652,
+      "sha256": "4e8adde0901ba7b535518d93ced8cea406cc906ff84aa37967d34dd89c09f01e"
+    },
+    {
+      "file": "viewer/config/display.rviz",
+      "bytes": 760,
+      "sha256": "863bafff7d7db2624e82a5f97357d74a2e00e02e7549e826134610027f7744b2"
+    },
+    {
+      "file": "viewer/config/kinematics.json",
+      "bytes": 19538,
+      "sha256": "fb4592fad1da04de5a42e0461633217a334e6b63a4a643e9e3d1964cd715fc31"
+    },
+    {
+      "file": "viewer/dual_arm_180.urdf",
+      "bytes": 20349,
+      "sha256": "9b5bd965f17bdde8d07d9ccc378009172a82f5bed04b72a8cd0e693a5fa6d2ef"
+    },
+    {
+      "file": "viewer/dual_arm_180_fixed.urdf",
+      "bytes": 19816,
+      "sha256": "5e51f52d4afd09c87ba9bc0f33e43735ed468cc8d0f64c9c9d7ea988d64c0063"
+    },
+    {
+      "file": "viewer/evidence/browser_follow_checks.json",
+      "bytes": 2512,
+      "sha256": "ba18d75a7c8bf02da01c3ad58f240793c7c7187acc77fd5163590e56beff21b0"
+    },
+    {
+      "file": "viewer/evidence/component_map.csv",
+      "bytes": 15581,
+      "sha256": "4d2239ecd412c8f881db37e84e773eabc9dd9a590178bc50dc98df88346fcc6a"
+    },
+    {
+      "file": "viewer/evidence/human_follow_validation.json",
+      "bytes": 2724,
+      "sha256": "b20885d668dcbbb69b2a8376f16b902abda710b38f7a05f40f0d5a6076163623"
+    },
+    {
+      "file": "viewer/evidence/human_rig_validation.json",
+      "bytes": 762,
+      "sha256": "a6bbfa2b68c1e8bf0c4aeb9e0782d46a5286935af48d2862f663c3095ed22935"
+    },
+    {
+      "file": "viewer/evidence/test_live_pose.mjs",
+      "bytes": 3037,
+      "sha256": "f6ae26dab66318f80507b19e044d40142b122ecf556db5fc75804144cda4243b"
+    },
+    {
+      "file": "viewer/evidence/validate_human_follow.mjs",
+      "bytes": 3923,
+      "sha256": "32635863c764a920dd93161a1191c499bca1dc6fdb654ba5a3783d3b24d621ce"
+    },
+    {
+      "file": "viewer/evidence/validation_report.json",
+      "bytes": 1244,
+      "sha256": "1c3cc9bd83f01e6615b1627f74851f7ab25db8c49378369b4f3d1eaccc4a4490"
+    },
+    {
+      "file": "viewer/follow-mapping.mjs",
+      "bytes": 755,
+      "sha256": "9b19b0353acd5e0f24b9a99c3c1a6a9cdec0cb095222723a26693239f2818d01"
+    },
+    {
+      "file": "viewer/index.html",
+      "bytes": 7905,
+      "sha256": "a1e1be93bde373cf25d80300cf746e95e114fa01b2ae913d36d81fdf6cbe5ff8"
+    },
+    {
+      "file": "viewer/launch/display.launch.py",
+      "bytes": 1044,
+      "sha256": "38b02d081e7e46a87de3be85e0c8ada481e16085a1069e8601cdcff0abb5a3d6"
+    },
+    {
+      "file": "viewer/live-pose.mjs",
+      "bytes": 2930,
+      "sha256": "fc136b5f80b2fd662cf76113ec7664aca744b41d3d34221e610d8f1286f3db00"
+    },
+    {
+      "file": "viewer/live-read.mjs",
+      "bytes": 3471,
+      "sha256": "f5f919e4b505c8190283909e80135962dbfadcf6c1bd2b08ca7f94f1c59563ad"
+    },
+    {
+      "file": "viewer/meshes_m/left_forearm_motor.stl",
+      "bytes": 3261984,
+      "sha256": "d428e1f278a47f829bcb5ccf7e20ddb6afc367f9328f67415e7508b7ed047206"
+    },
+    {
+      "file": "viewer/meshes_m/left_forearm_structure.stl",
+      "bytes": 604084,
+      "sha256": "d1fb868374b4b0aa3238cc22fe69c7b626b76d63cbd5869420fd9c718349a9a2"
+    },
+    {
+      "file": "viewer/meshes_m/left_hand_motor.stl",
+      "bytes": 177384,
+      "sha256": "38dd21d97be66438552a1c0c3a43b5eb1964265d45f743ab21c092bf35599452"
+    },
+    {
+      "file": "viewer/meshes_m/left_hand_structure.stl",
+      "bytes": 237484,
+      "sha256": "64f97b38fdf0e92435b02ea02d69a6ef14934931ab35b90cfd632dcf38a0c2a7"
+    },
+    {
+      "file": "viewer/meshes_m/left_mount_motor.stl",
+      "bytes": 4208184,
+      "sha256": "3daedfe1e19d0bdd4b1ce1df1028f297b4c9c169b7dcb3b511cff0be9347a4e2"
+    },
+    {
+      "file": "viewer/meshes_m/left_mount_structure.stl",
+      "bytes": 712584,
+      "sha256": "af12b9f2d7c44e522295303bfe0f52aa81a76811edeb4966d2fee90da3b3f1d7"
+    },
+    {
+      "file": "viewer/meshes_m/left_rail_guide.stl",
+      "bytes": 394484,
+      "sha256": "2d7b5487e1f0d124d7e43001e39171398b0ce32a0a1ce73c8ce4ffe4e2297288"
+    },
+    {
+      "file": "viewer/meshes_m/left_rail_motor.stl",
+      "bytes": 270884,
+      "sha256": "4b96500bfa328f9cd62355847ae9dce79d927c14a7786ab60f05f9e903986017"
+    },
+    {
+      "file": "viewer/meshes_m/left_rail_stop.stl",
+      "bytes": 34284,
+      "sha256": "5078673f082bd08cc317c9a20d49f1490cbc1b74a9b58e3126289bc6ccc2659a"
+    },
+    {
+      "file": "viewer/meshes_m/left_shoulder_yoke_motor.stl",
+      "bytes": 3938584,
+      "sha256": "dbd904352e567940339ead03871cbfb82648c08f70ec46809f4cfc17c7489c5e"
+    },
+    {
+      "file": "viewer/meshes_m/left_shoulder_yoke_structure.stl",
+      "bytes": 235684,
+      "sha256": "289098347ce8e5a2f2e9bc891ce476e024b3255e32f45cc423ff51512dcf56a5"
+    },
+    {
+      "file": "viewer/meshes_m/left_upper_arm_cuff.stl",
+      "bytes": 207784,
+      "sha256": "681c8a1721fc051a42b95e5f3e3a67ef808b4fa8ecf54bc53832d1fd66dbe238"
+    },
+    {
+      "file": "viewer/meshes_m/left_upper_arm_motor.stl",
+      "bytes": 1771884,
+      "sha256": "0f1280e6b893e9b0d8d7b5b02db8309e7624f1aa077e693f055078a4688d7466"
+    },
+    {
+      "file": "viewer/meshes_m/left_upper_arm_slider.stl",
+      "bytes": 39084,
+      "sha256": "bd71bb85513d151fc4572d77934ee012506c98022415c5b6ead02f13117d2ebe"
+    },
+    {
+      "file": "viewer/meshes_m/left_upper_arm_structure.stl",
+      "bytes": 392384,
+      "sha256": "2a0e662731a9428a421db15b4b0e722f1c84d4db43e3a5a4cc88ce9e09ce521f"
+    },
+    {
+      "file": "viewer/meshes_m/right_forearm_motor.stl",
+      "bytes": 3261984,
+      "sha256": "815828239a5c37cd73012ee88a3a06bbdd7b123f7bee2bfa70a7ea1c75f7ac08"
+    },
+    {
+      "file": "viewer/meshes_m/right_forearm_structure.stl",
+      "bytes": 604084,
+      "sha256": "7eb703f338aa8b3b038109fd2b0525c711a230a8db71a645b1e490fabb4c2b5e"
+    },
+    {
+      "file": "viewer/meshes_m/right_hand_motor.stl",
+      "bytes": 177384,
+      "sha256": "88550804c0512a61e02c1a667170aae55c9e3192a131f035c452f4b52dcd3615"
+    },
+    {
+      "file": "viewer/meshes_m/right_hand_structure.stl",
+      "bytes": 237484,
+      "sha256": "42f575782037146114c6c74180596955373d58a186d6b7220f97e187817f6c4f"
+    },
+    {
+      "file": "viewer/meshes_m/right_mount_motor.stl",
+      "bytes": 4208184,
+      "sha256": "cc4650af6abb773f5c662a0c5488783a076b122735e247927768a040ffc137c9"
+    },
+    {
+      "file": "viewer/meshes_m/right_mount_structure.stl",
+      "bytes": 712584,
+      "sha256": "5d1fcf9831fc11f8ea1a4103abe3af849ed0585b5b18eb4e78f308b7b4b26428"
+    },
+    {
+      "file": "viewer/meshes_m/right_rail_guide.stl",
+      "bytes": 394484,
+      "sha256": "ef2bfc61a39b8499fdf7afb20ba6e7eb6f659457377ad16c7e5e87f745480f72"
+    },
+    {
+      "file": "viewer/meshes_m/right_rail_motor.stl",
+      "bytes": 270884,
+      "sha256": "24a73ae60278b677d6fcb9cc47274c26d9d96a1603bc50a8744a69995ebb0eca"
+    },
+    {
+      "file": "viewer/meshes_m/right_rail_stop.stl",
+      "bytes": 34284,
+      "sha256": "c847b56d3f0d37f5480ee75daedfb8f0043c415776b33648ee15bf6a81054294"
+    },
+    {
+      "file": "viewer/meshes_m/right_shoulder_yoke_motor.stl",
+      "bytes": 3938584,
+      "sha256": "ffee3dbb866108f2b92da2ed2b8cdac0a9bce54c106f0b22e46e539d57b43435"
+    },
+    {
+      "file": "viewer/meshes_m/right_shoulder_yoke_structure.stl",
+      "bytes": 235684,
+      "sha256": "0ca52cb395ecc7065fa9d8b1088257b2da91ccd293480034737e2141f86d7b8a"
+    },
+    {
+      "file": "viewer/meshes_m/right_upper_arm_cuff.stl",
+      "bytes": 207784,
+      "sha256": "6acdeb87a93fe774178e5f2c820698a3d4ffd5052892dcf3737aab887271c747"
+    },
+    {
+      "file": "viewer/meshes_m/right_upper_arm_motor.stl",
+      "bytes": 1771884,
+      "sha256": "2746104fd3929a63ae2c0d60bf13df091e69def109919a6083ba7948be1aae12"
+    },
+    {
+      "file": "viewer/meshes_m/right_upper_arm_slider.stl",
+      "bytes": 39084,
+      "sha256": "d2ad0d689375f11ee48cf0a538c7b8ce86d7dadc062eabe48b66baf0774891db"
+    },
+    {
+      "file": "viewer/meshes_m/right_upper_arm_structure.stl",
+      "bytes": 392384,
+      "sha256": "a68c1836d31f73eb987a14a80850137d7723790d2e8157582073daebd1662bbd"
+    },
+    {
+      "file": "viewer/package.xml",
+      "bytes": 672,
+      "sha256": "a8ccfc59bffbc6d59170364486b62d443bc6595ff4ef009f27e936f202bf6e8d"
+    },
+    {
+      "file": "viewer/preview/180mm_单臂双臂对照.png",
+      "bytes": 474134,
+      "sha256": "472bcdffcb0b042393ef5ed6f918847492e0cc9c3cc1b7219e42dd23c134aa4b"
+    },
+    {
+      "file": "viewer/preview/HUMAN_LICENSE.txt",
+      "bytes": 7048,
+      "sha256": "2f976aeae6ab25f75a68b01189b58e9be68baac37f1bad7ca34621a82084d835"
+    },
+    {
+      "file": "viewer/preview/dual_180.glb",
+      "bytes": 9672428,
+      "sha256": "e51c0fa6788a0e8fc9a3d5dcd4839db3bd56d9d9eec79826d77bc5bcb7ea3b5a"
+    },
+    {
+      "file": "viewer/preview/dual_180.png",
+      "bytes": 369183,
+      "sha256": "74f191d9626e904bdb12e93852d3f379fbf53ee545a97eb116c3b5b30eec7457"
+    },
+    {
+      "file": "viewer/preview/dual_180_front.png",
+      "bytes": 341876,
+      "sha256": "e471d4466569d85ee7eca328069d1f2e353250b2ae94e4ff52e7659867c2c9f7"
+    },
+    {
+      "file": "viewer/preview/human_dual.glb",
+      "bytes": 508132,
+      "sha256": "fd79f846c8c38283be0c9175456e28798ff097c9ba911e7d1308027e3de287af"
+    },
+    {
+      "file": "viewer/preview/human_dual_rig.bin",
+      "bytes": 1065072,
+      "sha256": "d893f9d9084e56362a81db179ed6f8f4d5f14f7185822493ce21c8a0cbbd62d6"
+    },
+    {
+      "file": "viewer/preview/human_dual_rig.json",
+      "bytes": 3937,
+      "sha256": "2d51578a2ec1d2b2a1bf4e04dcfb913b85ccb5a9a130d831d981360720f70a55"
+    },
+    {
+      "file": "viewer/preview/human_single.glb",
+      "bytes": 506604,
+      "sha256": "76f94eac896eee72f58c8ab7d792a54253689c248b5136d742084b92a4ce2019"
+    },
+    {
+      "file": "viewer/preview/human_single_rig.bin",
+      "bytes": 1060536,
+      "sha256": "19612608123af4e9653bd29ae6aa294f4222b2d13d6a9acf03da0a9a20cfce6e"
+    },
+    {
+      "file": "viewer/preview/human_single_rig.json",
+      "bytes": 3939,
+      "sha256": "78e3709801d05283fef43f2593417d20d7ee445259a8d18cc89568502dee4b9d"
+    },
+    {
+      "file": "viewer/preview/single_180.glb",
+      "bytes": 5283504,
+      "sha256": "e5791f68ec6642febfc7cbb01438a169fc3aa397eb5050a67e90522e21e66c2d"
+    },
+    {
+      "file": "viewer/preview/single_180.png",
+      "bytes": 340550,
+      "sha256": "70c1c9ba0006d61f0de82e37e4379b48f057f1a10cf6cece9e79230c0901e64d"
+    },
+    {
+      "file": "viewer/print_stl_mm/01_电机导轨_总长180mm.stl",
+      "bytes": 394484,
+      "sha256": "28f936cff88f8599d232f6e4d9911c6112518710b8ebf42f5d419875f39428fe"
+    },
+    {
+      "file": "viewer/print_stl_mm/02_自由滑块_槽口朝上.stl",
+      "bytes": 198284,
+      "sha256": "3f7377f670c64534282d72e17cf64e895e614b9bfa9089dfac1be194ed47b42d"
+    },
+    {
+      "file": "viewer/print_stl_mm/03_可拆下限位挡块.stl",
+      "bytes": 159484,
+      "sha256": "3d4a0ef2c7f43e17167b889f501222656b62492a28ef69339f1f77a91e47c8d5"
+    },
+    {
+      "file": "viewer/print_stl_mm/04_横置绑带座_安装面朝下.stl",
+      "bytes": 2702584,
+      "sha256": "c9ac1a1ecf5f14ecc550c1acea4f5fc9332c1eb9c71c5008f0c8914636d59261"
+    },
+    {
+      "file": "viewer/print_stl_mm/打印说明.md",
+      "bytes": 1560,
+      "sha256": "cc7dd9177f1d56774c57fe0a5a675b87d66610398d1db04f301c7ba122d5e5f5"
+    },
+    {
+      "file": "viewer/serve.py",
+      "bytes": 5641,
+      "sha256": "c67a2e9debf53947b76d65abea7d7825367fb66871172e96f67ec73c45a8ba32"
+    },
+    {
+      "file": "viewer/single_arm_180.urdf",
+      "bytes": 10356,
+      "sha256": "cc2dad6875be705d6f99033f54e10355da128c1d223374881bccf4990ae0cee8"
+    },
+    {
+      "file": "viewer/single_arm_180_fixed.urdf",
+      "bytes": 10088,
+      "sha256": "397b15a0405ffe3110a69be4962e0712ab1e9f4657b6c3d91725d60728215d05"
+    },
+    {
+      "file": "viewer/urdf/dual_arm_180.urdf",
+      "bytes": 22629,
+      "sha256": "cbf84edc15124da40b9c9127e087033b796f5a0bf9dbd7691c7547148a3473fc"
+    },
+    {
+      "file": "viewer/urdf/single_arm_180.urdf",
+      "bytes": 11496,
+      "sha256": "2f49684c0c08eea2c8948d78696319379552f1c29ef52a5098ac41ce5f43f4fb"
+    },
+    {
+      "file": "viewer/vendor/LICENSE",
+      "bytes": 1081,
+      "sha256": "bfe119ea4fd413f5f7ca3fcd63adb0c4a073ed39daa2fe7d3e6b769e21272601"
+    },
+    {
+      "file": "viewer/vendor/STLLoader.js",
+      "bytes": 10715,
+      "sha256": "023ed97f848b633d8bcd53d4db3b996d29d0c644088700691297c552257d480b"
+    },
+    {
+      "file": "viewer/vendor/controls/OrbitControls.js",
+      "bytes": 38697,
+      "sha256": "e1cdf5833c6e0aa095bd1a4f67dffe68f35677a992e1fb26fe374b5b759ce267"
+    },
+    {
+      "file": "viewer/vendor/loaders/GLTFLoader.js",
+      "bytes": 114883,
+      "sha256": "a2d45c28c56774cc789b99154e914c34db3197f9ea2b89fee27600cc2509b14f"
+    },
+    {
+      "file": "viewer/vendor/three.core.js",
+      "bytes": 1405971,
+      "sha256": "03fb6e9fa08628385a9096948593251ae473239c7039496d7c280cba73d84631"
+    },
+    {
+      "file": "viewer/vendor/three.module.js",
+      "bytes": 626071,
+      "sha256": "1bb0b770bac5da2b59b21aa5fff4c547eeb864d4e408e4c36fbc6ced1dce0e9e"
+    },
+    {
+      "file": "viewer/vendor/utils/BufferGeometryUtils.js",
+      "bytes": 35539,
+      "sha256": "fda7e946b8e0b5ab39b779206589e7a1079a22eb24efb89d7223e03fdfb1f751"
+    },
+    {
+      "file": "viewer/viewer.mjs",
+      "bytes": 16539,
+      "sha256": "fb47228d83230d2517a445efc0531f618401cc5ee09aceaa2354af1031e2f2db"
+    }
+  ]
+}

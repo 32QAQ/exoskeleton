@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>RDK X5 · 电机工作台</title><link rel="icon" href="/favicon.svg"><link rel="stylesheet" href="/style.css"></head>
+<body>
+<aside class="sidebar">
+  <a class="brand" href="/" aria-label="高擎电机工作台"><span class="brand-mark">H<span>↗</span></span><span>高擎 <b>CONTROL</b><small>电机调试工作台</small></span></a>
+  <div class="side-label">工作空间 <span>01</span></div>
+  <a class="nav-active" href="#impedance-control"><span>◉</span> 力位控制 <i></i></a>
+  <a class="text-button side-bus-link" href="#bus-control">总线综合控制 ↗</a>
+  <a class="text-button side-bus-link" href="#joint-setup">左臂关节与标定 ↗</a>
+  <a class="text-button side-bus-link" href="#free-drag">无重力减阻 demo ↗</a>
+  <a class="text-button side-bus-link" href="/robot/">三维实机联动 ↗</a>
+  <section class="host-card"><div class="row"><span class="eyebrow">控制主机</span><span class="dot" id="host-dot"></span></div><strong id="host-address">RDK X5 / can0</strong><p>RDK 本地控制 / SocketCAN</p><button class="button secondary full" id="connection-button">连接设置 <span>↗</span></button></section>
+  <div class="side-label">CAN 通道 <span>RDK CAN</span></div>
+  <div class="channels" id="channels" aria-label="选择 CAN 通道"></div>
+  <button class="button primary full" id="scan-button" disabled><span>⌕</span> 扫描当前通道</button>
+  <button class="button secondary full can-recover" id="can-recover" title="停止全部控制任务，重启所选 CAN 接口并扫描验证">清除 CAN 错误并重连</button>
+  <p class="can-recovery-result" id="can-recovery-result" role="status">恢复会取消运动任务；不会自动重新启动电机。</p>
+  <label class="check subtle"><input id="full-scan" type="checkbox"> 扫描全部 ID（1–126）</label>
+  <div class="side-note"><span class="tiny-dot"></span><div><b>经典 CAN · 1 Mbps</b><p>S2 电机 / 经典 CAN<br>CAN0 对应 RDK 板载 can0</p></div></div>
+  <div class="sidebar-bottom"><span>LOCAL CONSOLE</span><b>v1.3 RDK</b><p>力位、速度、位置与力矩，按 ID 独立控制。</p></div>
+</aside>
+<main>
+  <header><div><div class="breadcrumb">设备调试 <span>/</span> 电机工作台</div><h1>让每个关节，清晰可控<span class="title-dot">.</span></h1><p class="subtitle">实时状态、总线地址与零位，在一个工作台完成。</p></div><div class="header-actions"><div class="connection-state" id="connection-state"><span class="dot"></span> 未连接</div><button class="button stop" id="stop-channel" disabled>■ 停止当前通道</button></div></header>
+  <div class="demo-banner" id="readonly-banner" hidden>RDK 读取模式 · 可扫描与查看反馈；运动及配置写入尚未开启。</div>
+  <div class="demo-banner" id="demo-banner" hidden>演示模式 · 所有数据与配置均为模拟，不会连接或写入真实电机。</div>
+  <section class="device-panel panel"><div class="section-head"><div><span class="eyebrow">CONNECTED DEVICES</span><h2><span id="port-title">CAN1</span> · 设备列表 <span class="count" id="device-count">0</span></h2></div><div class="bus-summary" id="bus-summary">等待连接主控</div></div><div class="device-list" id="device-list"><div class="empty-state"><div class="empty-icon">⌁</div><b>连接主控，发现你的电机</b><p>使用左侧连接设置，然后扫描所选 CAN 通道。</p><button class="text-button" id="demo-button">先体验演示模式 →</button></div></div></section>
+  <section class="panel drag-panel" id="free-drag">
+    <div class="section-head"><div><span class="eyebrow">FRICTION COMPENSATION</span><h2>无重力 · 减阻 demo</h2></div><span class="tag">3532 / 4530 / 5036 · 编码器判向</span></div>
+    <div class="drag-body">
+      <p>人主动转动关节，电机沿运动方向补偿摩擦。检测到微小位移后短时补偿起步阻力，持续转动用下方设定值；不锁位置，不补偿重力。</p>
+      <div class="drag-toolbar"><label>电机<select id="drag-motor" aria-label="减阻电机"></select></label><label>体验时长 / s<input id="drag-duration" aria-label="减阻体验时长" type="number" min="1" max="600" value="120"></label><label>持续补偿 / N·m<input id="drag-friction" aria-label="手动摩擦补偿" type="number" min="0" max="0.12" step="0.01" value="0.05"></label><label>起步补偿 / N·m<input id="drag-breakaway" aria-label="起步摩擦补偿" type="number" min="0" max="0.30" step="0.01" value="0.20"></label></div>
+      <p id="drag-profile">选择电机后显示该型号的调参范围。</p>
+      <label class="check"><input id="drag-ready" type="checkbox">我已确认电机固定、可自由转动；空载辨识时不手扶输出端。</label>
+      <div class="drag-buttons"><button class="button primary" id="drag-tune">手动减阻 / 更新</button><button class="button secondary" id="drag-baseline">零力矩对照</button><button class="button secondary" id="drag-calibrate">空载自动辨识</button><button class="button secondary" id="drag-assist">使用辨识模型</button><button class="button stop-outline" id="drag-stop">停止 demo</button><button class="text-button" id="drag-export">导出本次记录 ↗</button></div>
+      <p id="drag-state" role="status">等待连接并选择电机。</p>
+      <div id="drag-model" class="drag-model">尚无本次连接的空载辨识结果。</div>
+      <p class="micro-note">手动调试：持续、起步补偿可分别调整，点击“手动减阻 / 更新”生效。起步补偿最多 150 ms，检测到至少 0.036° 位移才触发；持续转动不锁位置、不限制累计行程。自动辨识另用低速正反转，超出 20° 窗口、0.18 N·m 反馈或 4 rpm 即停止。关闭页面、心跳中断或到时停止。</p>
+    </div>
+  </section>
+  <section class="panel joint-panel" id="joint-setup">
+    <div class="section-head"><div><span class="eyebrow">ARM PREPARATION</span><h2 id="joint-title">左臂 · 五轴映射</h2></div><span class="tag" id="joint-readiness">等待关节状态</span></div>
+    <p class="joint-note" id="joint-summary">肩部两轴、肘部一轴、腕部两轴。动作轴向、正方向和机械零位待标定。</p>
+    <div class="motion-table-wrap"><table class="joint-table"><thead><tr><th>关节 / 电机</th><th>原始电机角度</th><th>标定关节角度</th><th>状态与待办</th></tr></thead><tbody id="joint-rows"></tbody></table></div>
+    <div class="joint-actions"><button class="button secondary" id="joint-capture" disabled>记录当前原始参考姿态</button><button class="text-button" id="joint-export">导出关节快照 ↗</button><span id="joint-capture-result" role="status"></span></div>
+    <p class="joint-note">参考记录只保存读数，不修改电机零位。轴向与传动关系确认后才显示关节角度；游戏反馈准备层只做计算预览，尚不驱动电机。</p>
+  </section>
+  <section class="panel impedance-panel" id="impedance-control">
+    <div class="section-head"><div><span class="eyebrow">IMPEDANCE CONTROL</span><h2>力位控制 <span class="count">主控阻抗环</span></h2></div><span class="imp-state" id="imp-state">等待选择电机</span></div>
+    <div class="imp-body">
+      <div class="imp-heading"><p>把关节调成一个可设定中心、弹性和阻尼的旋转弹簧。每个 ID 保存独立参数，点击启动/更新后生效。</p><label>控制对象<select id="imp-motor" aria-label="力位控制对象"></select></label></div>
+      <div class="imp-formula"><span>输出力矩</span><b>τ = Kp · (目标位置 − 实际位置) + Kd · (目标速度 − 实际速度) + τff</b><small>位置、速度在公式中使用 rad、rad/s；界面输入使用 °、rpm。</small></div>
+      <div class="imp-presets"><span>参数起点</span><button class="button secondary" data-imp-preset="soft">柔顺回中</button><button class="button secondary" data-imp-preset="track">位置跟随</button><button class="button secondary" data-imp-preset="damping">阻尼手感</button><small>只填入参数，不启动电机</small></div>
+      <div class="imp-fields">
+        <label>位置参考<select id="imp-reference" data-imp-field="position_reference"><option value="relative">启动位置 + 偏移</option><option value="absolute">电机绝对位置</option></select><small>更新时保持最初的启动参考</small></label>
+        <label><span id="imp-target-label">位置偏移 / °</span><input id="imp-target" data-imp-field="target" type="number" step="0.1" value="0"><button class="text-button" id="imp-capture">使用当前位置</button></label>
+        <label>刚度 Kp / N·m/rad<input id="imp-kp" data-imp-field="kp" type="number" min="0" max="20" step="0.1" value="1"><small>越大，回到目标位置的力越强</small></label>
+        <label>阻尼 Kd / N·m·s/rad<input id="imp-kd" data-imp-field="kd" type="number" min="0" max="2" step="0.01" value="0.1"><small>越大，抵抗速度变化的力越强</small></label>
+        <label>目标速度 / rpm<input id="imp-velocity" data-imp-field="velocity_rpm" type="number" step="0.1" value="0"><small>速度误差项；不会移动位置目标</small></label>
+        <label>前馈力矩 τff / N·m<input id="imp-ff" data-imp-field="feedforward_nm" type="number" step="0.01" value="0"><small>在弹簧和阻尼之外叠加力矩</small></label>
+        <label>下发力矩限幅 / N·m<input id="imp-output" data-imp-field="output_limit_nm" type="number" min="0.01" step="0.01" value="0.5"><small>合成力矩先限幅再下发，上限为型号额定值</small></label>
+        <label>运行时长 / s<input id="imp-duration" data-imp-field="duration" type="number" min="0.5" max="60" step="0.5" value="5"><small>到时自由停止，不继续保持位置</small></label>
+      </div>
+      <div class="imp-preview" id="imp-preview">选择在线电机后显示预估初始力矩。</div>
+      <div class="imp-live"><div><small>实际 / 目标位置</small><strong id="imp-position">—</strong></div><div><small>位置误差</small><strong id="imp-error">—</strong></div><div><small>反馈 / 合成力矩</small><strong id="imp-torque">—</strong></div></div>
+      <div class="imp-effective" id="imp-effective">等待运行 · 实际下发参数会显示在这里</div>
+      <div class="imp-actions"><label class="check"><input id="imp-ready" type="checkbox">运动空间和 ID 唯一已确认</label><div><button class="button primary" id="imp-start" disabled>启动力位控制</button><button class="button stop-outline" id="imp-stop" disabled>停止此 ID</button><button class="button secondary" id="imp-chart">跟踪曲线 ↗</button></div></div>
+      <p class="imp-note">主控逐次读取状态，计算弹簧 + 阻尼 + 前馈，再限幅并发送官方力矩指令。使用下方速度、力矩保护；Kp ≤20、Kd ≤2 为本软件调试范围。开启力位环时最多同时 4 台，周期超过 100 ms 或反馈缺失即停止；不是硬实时控制。所有停止均为自由停转。</p>
+    </div>
+  </section>
+  <section class="panel motion-panel" id="bus-control">
+    <div class="section-head"><div><span class="eyebrow">MULTI MOTOR CONTROL</span><h2>总线综合控制 <span class="count" id="motion-count">0 台运行</span></h2></div><button class="button stop" id="stop-all" disabled>■ 全部停止 · Esc</button></div>
+    <div class="motion-intro"><p>同一条 CAN 总线，每个 ID 独立设定目标。勾选多行可一次启动，各电机按自己的模式运行。</p><span id="motion-cycle">等待控制任务</span></div>
+    <div class="motion-limits"><label>速度 / 力矩保护<select id="motion-policy"><option value="catalog">按型号手册默认</option><option value="custom">自定义较低保护值</option></select></label><label class="custom-limit" hidden>速度保护 / rpm<input id="motion-speed" type="number" min="0.015" max="390" step="any" value="10" disabled></label><label class="custom-limit" hidden>力矩保护 / N·m<input id="motion-torque" type="number" min="0.05" max="28" step="0.01" value="2" disabled></label><label>加速度 / rpm/s<input id="motion-accel" type="number" min="0.06" max="30" step="0.06" value="1.98"></label></div>
+    <p class="motion-profile-note" id="motion-profile-note">每个 ID 自动使用自己的型号参数；具体阈值显示在各行。手册为 24 V 工况，按系列匹配，完整型号后缀待核对。</p>
+    <p class="motion-access" id="motion-access" role="status">请先连接主控并扫描电机。</p>
+    <div class="motion-arm"><label class="check"><input type="checkbox" id="motion-ready"><span>运动空间已确认，同一通道各电机 ID 唯一，可以执行下方目标。</span></label><button class="button primary" id="start-checked" disabled>启动勾选电机</button></div>
+    <div class="motion-table-wrap"><table class="motion-table"><thead><tr><th><input id="motion-check-all" type="checkbox" aria-label="勾选本通道在线电机"></th><th>电机 / 状态</th><th>实时反馈</th><th>控制模式</th><th>目标值</th><th>时长 / s</th><th>独立操作</th></tr></thead><tbody id="motion-rows"></tbody></table><div class="motion-empty" id="motion-empty">扫描当前通道后，各个 ID 会显示在这里。</div></div>
+    <div class="motion-foot"><span>目标编辑后点击启动/更新才生效；切换模式先停止。批量为逐 ID 下发，不保证严格同步。</span><span>页面失联 1.2 秒或时长结束 → 主控发送自由停止</span></div>
+    <details class="motion-details"><summary>型号参数、控制范围与保护说明</summary><p>依据高擎英文手册（封面修订 2026.11.16，24 V）：3532 默认 390 rpm / 3.9 N·m，4530 默认 155 rpm / 13 N·m，5036 默认 80 rpm / 28 N·m，分别取空载转速 / 堵转力矩。堵转力矩不表示可持续输出，力矩目标分别限制为额定 ±0.6 / ±2 / ±6 N·m。手册未给出本程序可执行的堵转持续时间或热保护模型。</p><p>纯力矩控制在空载时会持续加速；速度保护是反馈超限后停止，不是恒速限制。位置模式还将速度保护值作为下发的速度上限。保护不改变驱动器内部参数，不替代硬件急停；自由停止会滑行、不保持位置。</p><p>位置 −1179.648°～1179.612°，单次 0.5～60 秒，最多同时 12 台。累计行程不设停止阈值。加速度（最高 30 rpm/s）和时长是软件设置，无手册硬件上限依据；力位控制保留反馈位置量程边界检查。心跳、故障、丢反馈和总线错误保护始终保留；页面切到后台会撤销本页控制。</p></details>
+    <div id="motion-events" class="motion-events" aria-live="polite"></div>
+  </section>
+  <div class="workspace" id="monitor">
+    <div class="monitor-column">
+      <div class="selection-line"><h2 id="selected-title">实时反馈</h2><span class="live-caption" id="live-caption">尚未选择电机</span></div>
+      <div class="metrics"><article class="metric panel"><div>角位置 <span>POSITION</span></div><strong id="position-value">—</strong><small>° <span id="position-hint">电机坐标</span></small></article><article class="metric panel"><div>转速 <span>VELOCITY</span></div><strong id="velocity-value">—</strong><small>rpm <span>反馈值</span></small></article><article class="metric panel"><div>力矩 <span>TORQUE</span></div><strong id="torque-value">—</strong><small>N·m <span>电机估算反馈</span></small></article></div>
+      <section class="chart-panel panel"><div class="section-head"><div><span class="eyebrow">LIVE TELEMETRY</span><h2>实时趋势 <span class="chart-window">最近 30 秒</span></h2></div><div class="tabs" id="chart-tabs"><button class="active" data-metric="position_deg">位置</button><button data-metric="velocity_rpm">转速</button><button data-metric="torque_nm">力矩</button></div></div><div class="chart-wrap"><canvas id="chart" aria-label="所选电机最近30秒的反馈趋势"></canvas><div class="chart-empty" id="chart-empty">等待实时反馈</div></div><div class="chart-footer"><span><i></i> <span id="chart-legend">位置 / °</span></span><span id="sample-rate">采样 — Hz</span><button class="text-button" id="export-button" disabled>导出 CSV ↗</button></div></section>
+      <section class="details panel"><div><small>电机故障码</small><b id="fault-value">—</b></div><div><small>固件版本</small><b id="firmware-value">—</b></div><div><small>硬件版本</small><b id="hardware-value">—</b></div><div><small>数据时效</small><b id="age-value">—</b></div></section>
+      <p class="micro-note">型号后缀“…”表示经典 CAN 回复被截断；温度和运行模式未包含在当前状态帧中，不作推测。</p>
+    </div>
+    <aside class="config-column">
+      <section class="panel config-panel"><div class="section-head"><div><span class="eyebrow">CONFIGURATION</span><h2>设备配置</h2></div><span class="tag">按需写入</span></div><div class="config-body"><label for="new-id">总线地址 <span class="muted">MOTOR ID</span></label><div class="id-editor"><span class="id-current" id="current-id">—</span><span class="id-arrow">→</span><input id="new-id" type="number" min="1" max="126" step="1" value="2" aria-label="新的电机 ID"><button class="button secondary" id="change-id" disabled>修改 ID</button></div><p class="help">范围 1–126。同一 CAN 通道内，每台电机必须拥有唯一 ID。</p><div class="divider"></div><label>零位标定 <span class="muted">ZERO POSITION</span></label><p class="help">将电机放到机械参考位置，停止后，把当前位置写为电机零位。</p><button class="button secondary full" id="zero-button" disabled>◎ 将当前位置设为零位</button><div class="reference-row"><span>仅界面相对读数</span><button class="text-button" id="reference-button" disabled>设为显示参考</button><button class="text-button" id="clear-reference" hidden>清除</button></div><div class="divider"></div><div class="save-status" id="save-status">配置未改动</div><button class="button primary full" id="save-button" disabled>保存当前电机设置</button><p class="help">改 ID 与设零位后，可单独发送保存指令。保存以电机确认回复为准，断电保持需复核。</p></div></section>
+      <section class="setup-note"><span class="note-icon">↳</span><div><b>逐台标定，再合并总线</b><p>配置时只在当前通道连接一台电机。相同 ID 的多台电机无法被软件可靠区分。</p></div></section>
+      <button class="button stop-outline full" id="stop-selected" disabled>■ 停止所选电机</button><p class="micro-note">停止为软件自由停转指令，不替代硬件断电。</p>
+    </aside>
+  </div>
+  <section class="panel log-panel"><div class="section-head"><div><span class="eyebrow">ACTIVITY</span><h2>操作记录</h2></div><span class="muted">连接 · 扫描 · 回读确认</span></div><div id="log-list" class="log-list"><div class="log-empty">你的操作记录会显示在这里。</div></div></section>
+  <footer><span>HIGHTORQUE MOTOR WORKBENCH</span><span id="footer-status">本机服务已就绪 · 硬件未连接</span><a href="https://github.com/HighTorque-Robotics/motor_can_h730" target="_blank" rel="noreferrer">官方协议例程 ↗</a></footer>
+</main>
+<dialog id="connection-dialog"><form id="connection-form"><div class="dialog-head"><div><span class="eyebrow">RDK LOCAL CAN</span><h2>连接 RDK 本地 CAN</h2></div><button type="button" class="icon-button" data-close="connection-dialog" aria-label="关闭">×</button></div><p class="help">通过 RDK 板载 can0 连接 S2 电机，经典 CAN、1 Mbps。CAN 接口需先启用，点击后才会扫描。</p><p class="help" id="access-mode">读取模式：运动和配置写入尚未开启。</p><div class="form-error" id="connection-error" role="alert"></div><div class="dialog-actions"><button type="button" class="button secondary" id="disconnect-button">断开连接</button><button type="submit" class="button primary" id="connect-submit">连接并扫描</button></div></form></dialog>
+<dialog id="confirm-dialog"><form id="confirm-form"><div class="dialog-head"><div><span class="eyebrow">CONFIRM CHANGE</span><h2 id="confirm-title">确认配置</h2></div><button type="button" class="icon-button" data-close="confirm-dialog" aria-label="关闭">×</button></div><div class="target-card" id="confirm-target"></div><p id="confirm-description"></p><label class="check confirmation"><input type="checkbox" id="isolated-confirm" required><span>当前 CAN 通道只连接这一台电机，且电机已静止。</span></label><div class="form-error" id="confirm-error" role="alert"></div><div class="dialog-actions"><button type="button" class="button secondary" data-close="confirm-dialog">取消</button><button type="submit" class="button primary" id="confirm-submit">确认并回读验证</button></div></form></dialog>
+<div class="toast" id="toast" role="status" hidden></div>
+<script src="/app.js"></script>
+<script src="/impedance.js"></script>
+<script src="/joints.js"></script>
+<script src="/free_drag.js"></script>
+</body></html>

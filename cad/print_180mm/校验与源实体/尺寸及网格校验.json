@@ -1,0 +1,355 @@
+{
+  "units": "mm",
+  "total_length_mm": 180.0,
+  "rail_length_mm": 128.0,
+  "slider_guide_length_mm": 32,
+  "travel_mm": 96.0,
+  "sliding_clearance_mm": 0.3,
+  "extension_mm": 60.0,
+  "cut_plane_y_mm": -55,
+  "source_sha256": "eba909439a178f4e75cd70e21116e7c2812c44b56f9e42f542d9f0ea6dc48bfc",
+  "verification": "OpenCascade exact solids and STL readback; no SolidWorks launch",
+  "mesh": [
+    {
+      "file": "01_电机导轨_总长180mm.stl",
+      "size_xyz_mm": [
+        54.10342025756836,
+        180.0,
+        14.800000190734973
+      ],
+      "triangles": 7888,
+      "watertight": true,
+      "consistent_winding": true,
+      "connected_solids": 1,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "degenerate_triangles": 0,
+      "manifold_status": "NoError",
+      "volume_mm3": 88567.25877169025,
+      "exact_volume_mm3": 88569.47245474427,
+      "volume_error_percent": 0.002499374776288592,
+      "sha256": "28f936cff88f8599d232f6e4d9911c6112518710b8ebf42f5d419875f39428fe"
+    },
+    {
+      "file": "02_自由滑块_槽口朝上.stl",
+      "size_xyz_mm": [
+        40.0,
+        54.0,
+        12.100000381469727
+      ],
+      "triangles": 3964,
+      "watertight": true,
+      "consistent_winding": true,
+      "connected_solids": 1,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "degenerate_triangles": 0,
+      "manifold_status": "NoError",
+      "volume_mm3": 15318.240496703946,
+      "exact_volume_mm3": 15318.412184464303,
+      "volume_error_percent": 0.0011207934496743894,
+      "sha256": "3f7377f670c64534282d72e17cf64e895e614b9bfa9089dfac1be194ed47b42d",
+      "byte_identical_to_120mm_version": true
+    },
+    {
+      "file": "03_可拆下限位挡块.stl",
+      "size_xyz_mm": [
+        54.0,
+        8.0,
+        6.800000190734863
+      ],
+      "triangles": 3188,
+      "watertight": true,
+      "consistent_winding": true,
+      "connected_solids": 1,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "degenerate_triangles": 0,
+      "manifold_status": "NoError",
+      "volume_mm3": 2654.40234123274,
+      "exact_volume_mm3": 2654.3908882173178,
+      "volume_error_percent": 0.0004314743345908475,
+      "sha256": "3d4a0ef2c7f43e17167b889f501222656b62492a28ef69339f1f77a91e47c8d5",
+      "byte_identical_to_120mm_version": true
+    },
+    {
+      "file": "04_横置绑带座_安装面朝下.stl",
+      "size_xyz_mm": [
+        93.73301696777344,
+        80.0,
+        29.287187576293945
+      ],
+      "triangles": 54050,
+      "watertight": true,
+      "consistent_winding": true,
+      "connected_solids": 1,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "degenerate_triangles": 0,
+      "manifold_status": "NoError",
+      "volume_mm3": 62090.87748498021,
+      "exact_volume_mm3": 62091.22982660299,
+      "volume_error_percent": 0.0005674579546379171,
+      "sha256": "c9ac1a1ecf5f14ecc550c1acea4f5fc9332c1eb9c71c5008f0c8914636d59261",
+      "byte_identical_to_120mm_version": true
+    }
+  ],
+  "interference": [
+    {
+      "slider_center_y_mm": -136.5,
+      "pairs": [
+        {
+          "pair": [
+            0,
+            1
+          ],
+          "overlap_mm3": 0.0
+        },
+        {
+          "pair": [
+            0,
+            2
+          ],
+          "overlap_mm3": 0.0
+        },
+        {
+          "pair": [
+            0,
+            3
+          ],
+          "overlap_mm3": 0.0
+        },
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "overlap_mm3": 0.0
+        },
+        {
+          "pair": [
+            1,
+            3
+          ],
+          "overlap_mm3": 0.0
+        },
+        {
+          "pair": [
+            2,
+            3
+          ],
+          "overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "slider_center_y_mm": -112.5,
+      "pairs": [
+        {
+          "pair": [
+            0,
+            1
+          ],
+          "overlap_mm3": 0.0
+        },
+        {
+          "pair": [
+            0,
+            2
+          ],
+          "overlap_mm3": 0.0
+        },
+        {
+          "pair": [
+            0,
+            3
+          ],
+          "overlap_mm3": 0.0
+        },
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "overlap_mm3": 0.0
+        },
+        {
+          "pair": [
+            1,
+            3
+          ],
+          "overlap_mm3": 0.0
+        },
+        {
+          "pair": [
+            2,
+            3
+          ],
+          "overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "slider_center_y_mm": -88.5,
+      "pairs": [
+        {
+          "pair": [
+            0,
+            1
+          ],
+          "overlap_mm3": 0.0
+        },
+        {
+          "pair": [
+            0,
+            2
+          ],
+          "overlap_mm3": 0.0
+        },
+        {
+          "pair": [
+            0,
+            3
+          ],
+          "overlap_mm3": 0.0
+        },
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "overlap_mm3": 0.0
+        },
+        {
+          "pair": [
+            1,
+            3
+          ],
+          "overlap_mm3": 0.0
+        },
+        {
+          "pair": [
+            2,
+            3
+          ],
+          "overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "slider_center_y_mm": -64.5,
+      "pairs": [
+        {
+          "pair": [
+            0,
+            1
+          ],
+          "overlap_mm3": 0.0
+        },
+        {
+          "pair": [
+            0,
+            2
+          ],
+          "overlap_mm3": 0.0
+        },
+        {
+          "pair": [
+            0,
+            3
+          ],
+          "overlap_mm3": 0.0
+        },
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "overlap_mm3": 0.0
+        },
+        {
+          "pair": [
+            1,
+            3
+          ],
+          "overlap_mm3": 0.0
+        },
+        {
+          "pair": [
+            2,
+            3
+          ],
+          "overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "slider_center_y_mm": -40.5,
+      "pairs": [
+        {
+          "pair": [
+            0,
+            1
+          ],
+          "overlap_mm3": 0.0
+        },
+        {
+          "pair": [
+            0,
+            2
+          ],
+          "overlap_mm3": 0.0
+        },
+        {
+          "pair": [
+            0,
+            3
+          ],
+          "overlap_mm3": 0.0
+        },
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "overlap_mm3": 0.0
+        },
+        {
+          "pair": [
+            1,
+            3
+          ],
+          "overlap_mm3": 0.0
+        },
+        {
+          "pair": [
+            2,
+            3
+          ],
+          "overlap_mm3": 0.0
+        }
+      ]
+    }
+  ],
+  "upper_motor_interface_symmetric_difference_mm3": [
+    0.0,
+    0.0
+  ],
+  "lower_stop_attachment_symmetric_difference_mm3": [
+    0.0,
+    0.0
+  ],
+  "rail_bounds_mm": [
+    -27.051710281722592,
+    -160.5,
+    -1.110223024625e-13,
+    27.051710281801178,
+    19.5,
+    14.8
+  ],
+  "rail_volume_mm3": 88569.47245474345,
+  "analytic_expected_volume_mm3": 88569.47245474425,
+  "section_area_mm2": 552,
+  "body_valid": true,
+  "solid_count": 1
+}

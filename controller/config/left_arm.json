@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "rig_id": "left_arm",
+  "side": "left",
+  "feedback_mode": "preview_only",
+  "max_state_age_ms": 200,
+  "joints": [
+    {
+      "key": "left_shoulder_1",
+      "label": "左肩轴 1",
+      "region": "shoulder",
+      "port": 0,
+      "motor_id": 1,
+      "expected_series": "5036",
+      "axis": null,
+      "calibration": {
+        "verified": false,
+        "transmission": "unverified",
+        "direction": null,
+        "motor_deg_per_joint_deg": null,
+        "zero_motor_deg": null,
+        "min_deg": null,
+        "max_deg": null,
+        "max_velocity_deg_s": null,
+        "max_torque_nm": null,
+        "max_motor_torque_nm": null
+      }
+    },
+    {
+      "key": "left_shoulder_2",
+      "label": "左肩轴 2",
+      "region": "shoulder",
+      "port": 0,
+      "motor_id": 2,
+      "expected_series": "5036",
+      "axis": null,
+      "calibration": {
+        "verified": false,
+        "transmission": "unverified",
+        "direction": null,
+        "motor_deg_per_joint_deg": null,
+        "zero_motor_deg": null,
+        "min_deg": null,
+        "max_deg": null,
+        "max_velocity_deg_s": null,
+        "max_torque_nm": null,
+        "max_motor_torque_nm": null
+      }
+    },
+    {
+      "key": "left_elbow",
+      "label": "左肘",
+      "region": "elbow",
+      "port": 0,
+      "motor_id": 3,
+      "expected_series": "4530",
+      "axis": null,
+      "calibration": {
+        "verified": false,
+        "transmission": "unverified",
+        "direction": null,
+        "motor_deg_per_joint_deg": null,
+        "zero_motor_deg": null,
+        "min_deg": null,
+        "max_deg": null,
+        "max_velocity_deg_s": null,
+        "max_torque_nm": null,
+        "max_motor_torque_nm": null
+      }
+    },
+    {
+      "key": "left_wrist_1",
+      "label": "左腕",
+      "region": "wrist",
+      "port": 0,
+      "motor_id": 4,
+      "expected_series": "3532",
+      "axis": null,
+      "calibration": {
+        "verified": false,
+        "transmission": "unverified",
+        "direction": null,
+        "motor_deg_per_joint_deg": null,
+        "zero_motor_deg": null,
+        "min_deg": null,
+        "max_deg": null,
+        "max_velocity_deg_s": null,
+        "max_torque_nm": null,
+        "max_motor_torque_nm": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+[Unit]
+Description=RDK X5 HighTorque motor console (idle until explicitly connected)
+After=network.target hightorque-rdk-can.service
+Wants=hightorque-rdk-can.service
+
+[Service]
+Type=simple
+User=sunrise
+WorkingDirectory=/home/sunrise/HighTorqueConsole_RDK
+EnvironmentFile=/home/sunrise/HighTorqueConsole_RDK/deploy/rdk.env
+ExecStart=/usr/bin/python3 -u /home/sunrise/HighTorqueConsole_RDK/server.py --port 18765
+Restart=on-failure
+RestartSec=3
+KillMode=mixed
+TimeoutStopSec=8
+UMask=0077
+
+[Install]
+WantedBy=multi-user.target

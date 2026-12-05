@@ -1,0 +1,26 @@
+[
+  {
+    "mode": "single",
+    "vertices": 12626,
+    "faces": 25248,
+    "bones": 7,
+    "zero_pose_error_m": 2.220446049250313e-16,
+    "max_dropped_weight": 1.1102230246251565e-16,
+    "distant_transfer_vertices": 0,
+    "distant_transfer_max_arm_weight": 0.0,
+    "max_weight_transfer_distance_m": 1.2013700229374393e-07,
+    "rest_elbow_deg": 69.2773646984571
+  },
+  {
+    "mode": "dual",
+    "vertices": 12680,
+    "faces": 25356,
+    "bones": 7,
+    "zero_pose_error_m": 2.220446049250313e-16,
+    "max_dropped_weight": 1.1102230246251565e-16,
+    "distant_transfer_vertices": 46,
+    "distant_transfer_max_arm_weight": 0.0,
+    "max_weight_transfer_distance_m": 0.040370680498369386,
+    "rest_elbow_deg": 69.2773646984571
+  }
+]

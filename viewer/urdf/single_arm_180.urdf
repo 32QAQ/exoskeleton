@@ -1,0 +1,280 @@
+<?xml version='1.0' encoding='utf8'?>
+<robot name="exoskeleton_180_left">
+  <!--SI units: metres/radians; ROS X forward, Y left, Z up. Zero pose is the fitted pose.-->
+  <!--Visualization/kinematic model only. Continuous does not certify full rotation. No calibrated inertias or actuator limits.-->
+  <!--Decoupled worn modules are connected by virtual rigid wearer attachments; no soft tissue or strap dynamics.-->
+  <link name="base_link" />
+  <link name="left_mount">
+    <visual name="left_mount_motor_visual">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://exoskeleton_180_description/meshes_m/left_mount_motor.stl" scale="1 1 1" />
+      </geometry>
+      <material name="left_mount_0">
+        <color rgba="0.23 0.26 0.3 1" />
+      </material>
+    </visual>
+    <collision name="left_mount_motor_collision">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://exoskeleton_180_description/meshes_m/left_mount_motor.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+    <visual name="left_mount_structure_visual">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://exoskeleton_180_description/meshes_m/left_mount_structure.stl" scale="1 1 1" />
+      </geometry>
+      <material name="left_mount_1">
+        <color rgba="0.12 0.34 0.44 1" />
+      </material>
+    </visual>
+    <collision name="left_mount_structure_collision">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://exoskeleton_180_description/meshes_m/left_mount_structure.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="left_shoulder_yoke">
+    <visual name="left_shoulder_yoke_motor_visual">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://exoskeleton_180_description/meshes_m/left_shoulder_yoke_motor.stl" scale="1 1 1" />
+      </geometry>
+      <material name="left_shoulder_yoke_0">
+        <color rgba="0.23 0.26 0.3 1" />
+      </material>
+    </visual>
+    <collision name="left_shoulder_yoke_motor_collision">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://exoskeleton_180_description/meshes_m/left_shoulder_yoke_motor.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+    <visual name="left_shoulder_yoke_structure_visual">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://exoskeleton_180_description/meshes_m/left_shoulder_yoke_structure.stl" scale="1 1 1" />
+      </geometry>
+      <material name="left_shoulder_yoke_1">
+        <color rgba="0.12 0.34 0.44 1" />
+      </material>
+    </visual>
+    <collision name="left_shoulder_yoke_structure_collision">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://exoskeleton_180_description/meshes_m/left_shoulder_yoke_structure.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="left_rail">
+    <visual name="left_rail_guide_visual">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://exoskeleton_180_description/meshes_m/left_rail_guide.stl" scale="1 1 1" />
+      </geometry>
+      <material name="left_rail_0">
+        <color rgba="0.1 0.52 0.56 1" />
+      </material>
+    </visual>
+    <collision name="left_rail_guide_collision">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://exoskeleton_180_description/meshes_m/left_rail_guide.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+    <visual name="left_rail_motor_visual">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://exoskeleton_180_description/meshes_m/left_rail_motor.stl" scale="1 1 1" />
+      </geometry>
+      <material name="left_rail_1">
+        <color rgba="0.23 0.26 0.3 1" />
+      </material>
+    </visual>
+    <collision name="left_rail_motor_collision">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://exoskeleton_180_description/meshes_m/left_rail_motor.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+    <visual name="left_rail_stop_visual">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://exoskeleton_180_description/meshes_m/left_rail_stop.stl" scale="1 1 1" />
+      </geometry>
+      <material name="left_rail_2">
+        <color rgba="0.24 0.29 0.34 1" />
+      </material>
+    </visual>
+    <collision name="left_rail_stop_collision">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://exoskeleton_180_description/meshes_m/left_rail_stop.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="left_upper_arm">
+    <visual name="left_upper_arm_cuff_visual">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://exoskeleton_180_description/meshes_m/left_upper_arm_cuff.stl" scale="1 1 1" />
+      </geometry>
+      <material name="left_upper_arm_0">
+        <color rgba="0.91 0.58 0.25 1" />
+      </material>
+    </visual>
+    <collision name="left_upper_arm_cuff_collision">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://exoskeleton_180_description/meshes_m/left_upper_arm_cuff.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+    <visual name="left_upper_arm_motor_visual">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://exoskeleton_180_description/meshes_m/left_upper_arm_motor.stl" scale="1 1 1" />
+      </geometry>
+      <material name="left_upper_arm_1">
+        <color rgba="0.23 0.26 0.3 1" />
+      </material>
+    </visual>
+    <collision name="left_upper_arm_motor_collision">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://exoskeleton_180_description/meshes_m/left_upper_arm_motor.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+    <visual name="left_upper_arm_slider_visual">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://exoskeleton_180_description/meshes_m/left_upper_arm_slider.stl" scale="1 1 1" />
+      </geometry>
+      <material name="left_upper_arm_2">
+        <color rgba="0.96 0.52 0.12 1" />
+      </material>
+    </visual>
+    <collision name="left_upper_arm_slider_collision">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://exoskeleton_180_description/meshes_m/left_upper_arm_slider.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+    <visual name="left_upper_arm_structure_visual">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://exoskeleton_180_description/meshes_m/left_upper_arm_structure.stl" scale="1 1 1" />
+      </geometry>
+      <material name="left_upper_arm_3">
+        <color rgba="0.12 0.34 0.44 1" />
+      </material>
+    </visual>
+    <collision name="left_upper_arm_structure_collision">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://exoskeleton_180_description/meshes_m/left_upper_arm_structure.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="left_forearm">
+    <visual name="left_forearm_motor_visual">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://exoskeleton_180_description/meshes_m/left_forearm_motor.stl" scale="1 1 1" />
+      </geometry>
+      <material name="left_forearm_0">
+        <color rgba="0.23 0.26 0.3 1" />
+      </material>
+    </visual>
+    <collision name="left_forearm_motor_collision">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://exoskeleton_180_description/meshes_m/left_forearm_motor.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+    <visual name="left_forearm_structure_visual">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://exoskeleton_180_description/meshes_m/left_forearm_structure.stl" scale="1 1 1" />
+      </geometry>
+      <material name="left_forearm_1">
+        <color rgba="0.12 0.34 0.44 1" />
+      </material>
+    </visual>
+    <collision name="left_forearm_structure_collision">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://exoskeleton_180_description/meshes_m/left_forearm_structure.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="left_hand">
+    <visual name="left_hand_motor_visual">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://exoskeleton_180_description/meshes_m/left_hand_motor.stl" scale="1 1 1" />
+      </geometry>
+      <material name="left_hand_0">
+        <color rgba="0.23 0.26 0.3 1" />
+      </material>
+    </visual>
+    <collision name="left_hand_motor_collision">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://exoskeleton_180_description/meshes_m/left_hand_motor.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+    <visual name="left_hand_structure_visual">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://exoskeleton_180_description/meshes_m/left_hand_structure.stl" scale="1 1 1" />
+      </geometry>
+      <material name="left_hand_1">
+        <color rgba="0.12 0.34 0.44 1" />
+      </material>
+    </visual>
+    <collision name="left_hand_structure_collision">
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://exoskeleton_180_description/meshes_m/left_hand_structure.stl" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="left_mount_fixed" type="fixed">
+    <parent link="base_link" />
+    <child link="left_mount" />
+    <origin xyz="0.0165713197524 0.190231543285 1.33433477995" rpy="0 0 0" />
+  </joint>
+  <joint name="left_shoulder_1" type="continuous">
+    <parent link="left_mount" />
+    <child link="left_shoulder_yoke" />
+    <origin xyz="-0.0600713197524 0.142568456715 0.0933515896609" rpy="0 0 0" />
+    <axis xyz="-1 0 0" />
+  </joint>
+  <joint name="left_shoulder_2" type="continuous">
+    <parent link="left_shoulder_yoke" />
+    <child link="left_rail" />
+    <origin xyz="0.0435 -0.0164 -0.06" rpy="0 0 0" />
+    <axis xyz="0 1 0" />
+  </joint>
+  <joint name="left_slide" type="prismatic">
+    <parent link="left_rail" />
+    <child link="left_upper_arm" />
+    <origin xyz="0 -0.001 -0.0765" rpy="0 0 0" />
+    <axis xyz="0 0 -1" />
+    <limit lower="-0.036" upper="0.060" effort="0" velocity="0" />
+  </joint>
+  <joint name="left_elbow" type="continuous">
+    <parent link="left_upper_arm" />
+    <child link="left_forearm" />
+    <origin xyz="0 0.038 -0.274" rpy="0 0 0" />
+    <axis xyz="0 -1 0" />
+  </joint>
+  <joint name="left_wrist" type="continuous">
+    <parent link="left_forearm" />
+    <child link="left_hand" />
+    <origin xyz="0.235103902439 -0.0130525781493 -0.0823954075491" rpy="0 0 0" />
+    <axis xyz="-0.0297389545934 -0.996461935276 -0.078607926612" />
+  </joint>
+</robot>

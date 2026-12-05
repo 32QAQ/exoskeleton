@@ -1,0 +1,93 @@
+{
+  "purpose": "Illustrative bidirectional human/exoskeleton viewer, not dynamics",
+  "mappingSamples": 16,
+  "rigs": [
+    {
+      "mode": "single",
+      "vertices": 12626,
+      "maxRestErrorM": 5.611700514685964e-8,
+      "cases": [
+        {
+          "side": "left",
+          "segment": "upper",
+          "movedVertices": 1667,
+          "maxDisplacementM": 0.2420625522219027,
+          "oppositeSideDisplacementM": 5.27875305935671e-8,
+          "midlineDisplacementM": 0
+        },
+        {
+          "side": "left",
+          "segment": "forearm",
+          "movedVertices": 1393,
+          "maxDisplacementM": 0.20744053910127364,
+          "oppositeSideDisplacementM": 5.27875305935671e-8,
+          "midlineDisplacementM": 0
+        },
+        {
+          "side": "left",
+          "segment": "hand",
+          "movedVertices": 1191,
+          "maxDisplacementM": 0.08351402091624788,
+          "oppositeSideDisplacementM": 5.27875305935671e-8,
+          "midlineDisplacementM": 0
+        }
+      ]
+    },
+    {
+      "mode": "dual",
+      "vertices": 12680,
+      "maxRestErrorM": 5.611700514685964e-8,
+      "cases": [
+        {
+          "side": "left",
+          "segment": "upper",
+          "movedVertices": 1667,
+          "maxDisplacementM": 0.2420625522219027,
+          "oppositeSideDisplacementM": 5.611700514685964e-8,
+          "midlineDisplacementM": 0
+        },
+        {
+          "side": "left",
+          "segment": "forearm",
+          "movedVertices": 1393,
+          "maxDisplacementM": 0.20744053910127364,
+          "oppositeSideDisplacementM": 5.611700514685964e-8,
+          "midlineDisplacementM": 0
+        },
+        {
+          "side": "left",
+          "segment": "hand",
+          "movedVertices": 1191,
+          "maxDisplacementM": 0.08351402091624788,
+          "oppositeSideDisplacementM": 5.611700514685964e-8,
+          "midlineDisplacementM": 0
+        },
+        {
+          "side": "right",
+          "segment": "upper",
+          "movedVertices": 1667,
+          "maxDisplacementM": 0.2420625522219027,
+          "oppositeSideDisplacementM": 5.611700514685964e-8,
+          "midlineDisplacementM": 0
+        },
+        {
+          "side": "right",
+          "segment": "forearm",
+          "movedVertices": 1393,
+          "maxDisplacementM": 0.20744053910127364,
+          "oppositeSideDisplacementM": 5.611700514685964e-8,
+          "midlineDisplacementM": 0
+        },
+        {
+          "side": "right",
+          "segment": "hand",
+          "movedVertices": 1191,
+          "maxDisplacementM": 0.08351402091624788,
+          "oppositeSideDisplacementM": 5.611700514685964e-8,
+          "midlineDisplacementM": 0
+        }
+      ]
+    }
+  ],
+  "passed": true
+}

@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=RDK Motor Console
+Name[zh_CN]=RDK 电机工作台
+Comment=Local HighTorque motor console
+Exec=xdg-open http://127.0.0.1:18765/
+Icon=applications-engineering
+Terminal=false
+Categories=Development;Engineering;

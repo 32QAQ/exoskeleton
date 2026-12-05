@@ -1,0 +1,44 @@
+{
+  "passed": true,
+  "parser": "urdf_parser_py",
+  "variants": [
+    {
+      "variant": "single",
+      "links": 7,
+      "joints": 6,
+      "movable_joints": 5,
+      "visual_meshes": 15,
+      "max_zero_pose_origin_error_m": 9.07496300328603e-13,
+      "mesh_paths_resolved": true,
+      "joint_motion_checks_passed": true,
+      "cross_arm_independence_passed": false
+    },
+    {
+      "variant": "dual",
+      "links": 13,
+      "joints": 12,
+      "movable_joints": 10,
+      "visual_meshes": 30,
+      "max_zero_pose_origin_error_m": 9.07496300328603e-13,
+      "mesh_paths_resolved": true,
+      "joint_motion_checks_passed": true,
+      "cross_arm_independence_passed": true
+    }
+  ],
+  "max_reflected_motion_error": 0,
+  "max_reflected_mesh_error_m": 0,
+  "export_bounds_error_m": 1.4692544958450071e-08,
+  "native_solidworks_reopened": false,
+  "ros2_runtime_tested": false,
+  "dynamics_tested": false,
+  "physical_rotary_limits_validated": false,
+  "full_motion_body_collision_checked": false,
+  "browser_checks": {
+    "single_loaded": true,
+    "dual_loaded": true,
+    "left_elbow_control": true,
+    "right_slide_control": true,
+    "reset_pose": true,
+    "console_errors": []
+  }
+}

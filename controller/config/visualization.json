@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "joints": {
+    "left_shoulder_1": {
+      "port": 0,
+      "motor_id": 1,
+      "direction": -1,
+      "ratio": 1.0,
+      "zero_motor_deg": null,
+      "offset_deg": 0.0,
+      "reference_model": null,
+      "reference_firmware": null,
+      "reference_pose": null,
+      "reference_status": null
+    },
+    "left_shoulder_2": {
+      "port": 0,
+      "motor_id": 2,
+      "direction": -1,
+      "ratio": 1.0,
+      "zero_motor_deg": null,
+      "offset_deg": 0.0,
+      "reference_model": null,
+      "reference_firmware": null,
+      "reference_pose": null,
+      "reference_status": null
+    },
+    "left_elbow": {
+      "port": 0,
+      "motor_id": 3,
+      "direction": -1,
+      "ratio": 1.0,
+      "zero_motor_deg": null,
+      "offset_deg": 0.0,
+      "reference_model": null,
+      "reference_firmware": null,
+      "reference_pose": null,
+      "reference_status": null
+    },
+    "left_wrist": {
+      "port": 0,
+      "motor_id": 4,
+      "direction": -1,
+      "ratio": 1.0,
+      "zero_motor_deg": null,
+      "offset_deg": 0.0,
+      "reference_model": null,
+      "reference_firmware": null,
+      "reference_pose": null,
+      "reference_status": null
+    },
+    "right_shoulder_1": {
+      "port": 0,
+      "motor_id": 6,
+      "direction": 1,
+      "ratio": 1.0,
+      "zero_motor_deg": 0.0,
+      "offset_deg": 0.0,
+      "reference_model": "5036_0",
+      "reference_firmware": "0.6.5",
+      "reference_pose": "arms_down",
+      "reference_status": "verified"
+    },
+    "right_shoulder_2": {
+      "port": 0,
+      "motor_id": 7,
+      "direction": 1,
+      "ratio": 1.0,
+      "zero_motor_deg": 0.0,
+      "offset_deg": 0.0,
+      "reference_model": "5036_0",
+      "reference_firmware": "0.6.5",
+      "reference_pose": "arms_down",
+      "reference_status": "verified"
+    },
+    "right_elbow": {
+      "port": 0,
+      "motor_id": 8,
+      "direction": 1,
+      "ratio": 1.0,
+      "zero_motor_deg": 0.0,
+      "offset_deg": -69.2773646984571,
+      "reference_model": "4530_0",
+      "reference_firmware": "0.6.5",
+      "reference_pose": "arms_down",
+      "reference_status": "verified"
+    },
+    "right_wrist": {
+      "port": 0,
+      "motor_id": 9,
+      "direction": 1,
+      "ratio": 1.0,
+      "zero_motor_deg": 0.0,
+      "offset_deg": 0.0,
+      "reference_model": "3532_0",
+      "reference_firmware": "0.6.6",
+      "reference_pose": "arms_down",
+      "reference_status": "verified"
+    }
+  }
+}

@@ -1,0 +1,272 @@
+[
+  {
+    "file": "180mm_原生装配预览.png",
+    "bytes": 232360,
+    "sha256": "8fcb57316ad21544bb872bcef07a2d6927a62cab1e137179e2729a6ca44b06f6"
+  },
+  {
+    "file": "SolidWorks_180mm/180_01_电机导轨180mm_独立实体.SLDPRT",
+    "bytes": 112857,
+    "sha256": "0efdf6b7f35dbf9c235db5d7d39fb089940b197563b64a33e7c3691ca7797b13"
+  },
+  {
+    "file": "SolidWorks_180mm/180_02_自由滑块_R3.SLDPRT",
+    "bytes": 153386,
+    "sha256": "63c000e05d1bf0fb053d79f4df588f2123ba5abed680b36bf470cae4e3e77bf0"
+  },
+  {
+    "file": "SolidWorks_180mm/180_03_可拆限位_R3.SLDPRT",
+    "bytes": 111297,
+    "sha256": "5bb52ef26bbb2c5487a6fc81e47f7a85c1904aec0424f515a195ea2e60c1ccce"
+  },
+  {
+    "file": "SolidWorks_180mm/180_04_横置绑带座_R3.SLDPRT",
+    "bytes": 294128,
+    "sha256": "990233a7fde700b6b4d034a08e193818e0caec3383d1448887d986349127d00e"
+  },
+  {
+    "file": "SolidWorks_180mm/180_2内齿44382.0.SLDPRT",
+    "bytes": 470892,
+    "sha256": "829c1ae124c7663e0714a7c5dfbc15aa39b243f78bda432524eb5b143a6362a4"
+  },
+  {
+    "file": "SolidWorks_180mm/180_303742.0.SLDPRT",
+    "bytes": 45268,
+    "sha256": "11203930a0433fc995459fdcaa8dd850c638dfd42a68c9527c04a70fa328c59c"
+  },
+  {
+    "file": "SolidWorks_180mm/180_35-44-5橡胶密封型-6707 2rs.SLDPRT",
+    "bytes": 48302,
+    "sha256": "39fa230636d6e077c5e621d48a80ab9b074005a4789562a91f7c8c7baef63e35"
+  },
+  {
+    "file": "SolidWorks_180mm/180_3536-25-32-4-6705 2rs1.3.SLDPRT",
+    "bytes": 45923,
+    "sha256": "1f8065d4171a45f7d832530739e59c05339d32954e2d4294750daf1605bcfa1b"
+  },
+  {
+    "file": "SolidWorks_180mm/180_3536-32一级4速比内齿-1.3.SLDPRT",
+    "bytes": 451426,
+    "sha256": "51c7deb871fc00fe52eba812d0ff00161ebea6e015f1c92b5f498923b5896b22"
+  },
+  {
+    "file": "SolidWorks_180mm/180_3536-32二级8速比内齿-1.3.SLDPRT",
+    "bytes": 735112,
+    "sha256": "31c7df4dd50e0ff389690af11fe19e98c7d0707b2d3985a3d833438390f8908b"
+  },
+  {
+    "file": "SolidWorks_180mm/180_3536-32二级8速比输出盘-1.3.SLDPRT",
+    "bytes": 57385,
+    "sha256": "8ef2c56fe96b0a480a5a402d9ca9749756fe878bb6d02acfbcb2e0460a5c3887"
+  },
+  {
+    "file": "SolidWorks_180mm/180_3536-外壳-1.3.SLDPRT",
+    "bytes": 139968,
+    "sha256": "03d244360da56fe83fa13dab59674a8768242e94f7fe8aae3a7883fe684e736b"
+  },
+  {
+    "file": "SolidWorks_180mm/180_3536-电机盖-1.3.SLDPRT",
+    "bytes": 99772,
+    "sha256": "6019805c7acb973879d2ba5923cfc7250ba27b9b5a19cf8c676815ee6c785974"
+  },
+  {
+    "file": "SolidWorks_180mm/180_3536-轴承座-1.3.SLDPRT",
+    "bytes": 142722,
+    "sha256": "da47957aa716971ee2f025a77b4b475f10f0851c3a91651b0bd36555c4a5925f"
+  },
+  {
+    "file": "SolidWorks_180mm/180_3536输出销1.3_35.5.SLDPRT",
+    "bytes": 42613,
+    "sha256": "e5bdf08199a388d29fda77df8ef867760887a07992a27c19e0a07034a7c0de11"
+  },
+  {
+    "file": "SolidWorks_180mm/180_3D_双编-5047-V2.0.0418_2025-04-18.SLDPRT",
+    "bytes": 679287,
+    "sha256": "241f4412905a60326678fb21747c4ed7c423072ea5263f44482bd1dc5dd3938d"
+  },
+  {
+    "file": "SolidWorks_180mm/180_4438-正装轴承座09102.0.SLDPRT",
+    "bytes": 93730,
+    "sha256": "e4448bf978056a96303de5413bbb9f443cc2e205017902d517b3b48dbb03a625"
+  },
+  {
+    "file": "SolidWorks_180mm/180_4438-电机盖-国产方案.SLDPRT",
+    "bytes": 127390,
+    "sha256": "1bb536da7243bdc9272fdfa835e5568517f8d80ea7cedd26d2a85ec2ca34151d"
+  },
+  {
+    "file": "SolidWorks_180mm/180_4438-输出盘-2.0.SLDPRT",
+    "bytes": 121018,
+    "sha256": "7301d77d22762973a2ef67b7270ea517cf0a34e41fdc97d985d3c3800c15355e"
+  },
+  {
+    "file": "SolidWorks_180mm/180_4438外壳03192.0.SLDPRT",
+    "bytes": 155912,
+    "sha256": "9d51f4ac71573848eba649332e85b8b047dd25be9da3951fff36db02eae60fae"
+  },
+  {
+    "file": "SolidWorks_180mm/180_4438输出编码器销2.0_35.5.SLDPRT",
+    "bytes": 43460,
+    "sha256": "4a7585630bf4e039645040f299311883cf621adf2dd239f0d25f965fe7111954"
+  },
+  {
+    "file": "SolidWorks_180mm/180_5036-02-2行星轮销.SLDPRT",
+    "bytes": 45789,
+    "sha256": "b9089c3f80a2e719c9f6f8d06363ec2076b99f7d7d55d36c5127c421b2bb3bc7"
+  },
+  {
+    "file": "SolidWorks_180mm/180_5036-02-二级8速比输出盘-非键槽-1.2.SLDPRT",
+    "bytes": 87125,
+    "sha256": "de3dec3e3b1ba6b2b94850806b3916783b736c57dccde1cbd24c259f2daaaf27"
+  },
+  {
+    "file": "SolidWorks_180mm/180_5036-02-外壳-1.1.SLDPRT",
+    "bytes": 156429,
+    "sha256": "035e39b080a0a73a0bb403d65174e323d5016a0fcc62a3e44dc768b8b8625a49"
+  },
+  {
+    "file": "SolidWorks_180mm/180_5036-02-正装轴承座-1.1.SLDPRT",
+    "bytes": 89842,
+    "sha256": "30100dd25cddcf15b13b286a12b0d84bcb93152231d3827cea90e95cf5ba55e6"
+  },
+  {
+    "file": "SolidWorks_180mm/180_5036-02-电机盖-1.1.SLDPRT",
+    "bytes": 141385,
+    "sha256": "545ec2fc790627cac44888f59d3fd2edb0954c1d0064b40a5632c0440dc399d7"
+  },
+  {
+    "file": "SolidWorks_180mm/180_5047-编码器销-2.0.SLDPRT",
+    "bytes": 44879,
+    "sha256": "aca6d9ccfb978c29f651c6ea2d7d668dae0830a4119a236bf3e4863bd7e0e874"
+  },
+  {
+    "file": "SolidWorks_180mm/180_hexagon socket head cap screws gb_GB_FASTENER_SCREWS_HSHCS M2.5X8-N.SLDPRT",
+    "bytes": 52192,
+    "sha256": "3770dea8f59830e243e136c3e9dad8e4609b47f42f178cf17f4ee736c67cbfca"
+  },
+  {
+    "file": "SolidWorks_180mm/180_HTDW-3532-02-DNE.SLDASM",
+    "bytes": 31095,
+    "sha256": "892dee3aeeddf45434d11156a9aa26f8d4938515617e2baef48a3e061eda65ef"
+  },
+  {
+    "file": "SolidWorks_180mm/180_HTDW-4530-02-DNE.SLDASM",
+    "bytes": 80692,
+    "sha256": "2a2d0dc36cb35baa9d6d0cc6a90ed77a587d45fc58e6c0fc305acfe942229661"
+  },
+  {
+    "file": "SolidWorks_180mm/180_HTDW-5022-02-DNE.SLDASM",
+    "bytes": 31505,
+    "sha256": "3e61773a6fecf5957d5f56687450ee19ba3d6b3c097045fc3c745b0a2154698f"
+  },
+  {
+    "file": "SolidWorks_180mm/180_m2-10-3十字沉头螺丝.SLDPRT",
+    "bytes": 49110,
+    "sha256": "e5e250d7365c60a12f37c9810d629df9868ab9ee5cdeb134b601d8f20811209e"
+  },
+  {
+    "file": "SolidWorks_180mm/180_m2-4-3十字沉头螺丝.SLDPRT",
+    "bytes": 51456,
+    "sha256": "7d8e6c9eef53cf7a7e5108d825d13ce54be21063bfad2d91389cc72dfe95be9c"
+  },
+  {
+    "file": "SolidWorks_180mm/180_m2-8-3.2杯头螺丝.SLDPRT",
+    "bytes": 50637,
+    "sha256": "dec2f27de5fa3db6f1cb041411a5cf6cafd5656e8130cd5b2c73b326cbb2de6e"
+  },
+  {
+    "file": "SolidWorks_180mm/180_M2.5-10-3.7杯头螺丝.SLDPRT",
+    "bytes": 52985,
+    "sha256": "26ddf25c06557a5b961183757598172652ddde86fe29342bf577053e80c84098"
+  },
+  {
+    "file": "SolidWorks_180mm/180_m3-6-4杯头螺丝.SLDPRT",
+    "bytes": 53313,
+    "sha256": "af2e4e39eef741f7c800e0a2d52b0db360ebc85bb2d80c508f9275cb614663ab"
+  },
+  {
+    "file": "SolidWorks_180mm/180_M3×14.SLDPRT",
+    "bytes": 164307,
+    "sha256": "fbecd23cc38a7169e92b575f9dc2d4ad73aedc4b7923a7c70f92ce1c8dbfc785"
+  },
+  {
+    "file": "SolidWorks_180mm/180_人体参考_240_330_280.SLDPRT",
+    "bytes": 1675999,
+    "sha256": "f2a77c1c57d4ac13181dc9b3d92fcd21c6b5c3bb74402a0550cf799b93fab675"
+  },
+  {
+    "file": "SolidWorks_180mm/180_打印件-电机连接支架J1J2.SLDPRT",
+    "bytes": 307074,
+    "sha256": "6bf7133e8b40e3814315f001f320c74092a83d671ce2ea955bde77d822b0db15"
+  },
+  {
+    "file": "SolidWorks_180mm/180_打印件-肘部连杆.SLDPRT",
+    "bytes": 271009,
+    "sha256": "86e6d886982650f2f3506b03aaa604559920c8d8a2bcc2f7e6750b713b4eab00"
+  },
+  {
+    "file": "SolidWorks_180mm/180_打印件-肩部连杆_独立实体.SLDPRT",
+    "bytes": 146775,
+    "sha256": "98993806afd2efa5c32a71ff593e61d4152829d59f6bdf5c93321dd108379348"
+  },
+  {
+    "file": "SolidWorks_180mm/180_打印件-连接件-肩外翻连接件.SLDPRT",
+    "bytes": 357648,
+    "sha256": "c63a76398da29e52320ba8e9dfb29bb26016bae9dbc33440f0eff52b5b129f9d"
+  },
+  {
+    "file": "SolidWorks_180mm/180_打印件-连杆板-肩部.SLDPRT",
+    "bytes": 277728,
+    "sha256": "3607553bea3ed2a81677e06461565ffa06981370965d6b96714e9758f92ce518"
+  },
+  {
+    "file": "SolidWorks_180mm/180_肩套_250内腔清理_独立实体.SLDPRT",
+    "bytes": 511136,
+    "sha256": "26fde348964d01b5403a87ca66f5cc7c7dd3914f4d9040ff312642d3feb458d7"
+  },
+  {
+    "file": "SolidWorks_180mm/180_肩部固定.SLDPRT",
+    "bytes": 293236,
+    "sha256": "785380ef07b4bd433e8944819faf07be240bb5821bea806df6890deef1962c60"
+  },
+  {
+    "file": "SolidWorks_180mm/180_肩部固定带2.SLDPRT",
+    "bytes": 265419,
+    "sha256": "a6115a3dbd6d3b901db9e2febc1ecccce6fca58b0ed1bc26ad17dfab2bc91ea6"
+  },
+  {
+    "file": "SolidWorks_180mm/180_腕关节解耦-V2.0.SLDPRT",
+    "bytes": 266824,
+    "sha256": "0f25efb6e1c9f33d8b18def622882df90e69840d5ab322ebf3a48410f40d8ea7"
+  },
+  {
+    "file": "SolidWorks_180mm/180_腕部固定带1.SLDPRT",
+    "bytes": 161627,
+    "sha256": "d4716c6caca912ab901f824b6d50247a2e0a0b164ac7f96072022a7043fc88a5"
+  },
+  {
+    "file": "SolidWorks_180mm/180_腕部连杆1.SLDPRT",
+    "bytes": 306812,
+    "sha256": "5263c65cd66db414127efa1096f83d6fcc9438de807506d254cb84719a7fecf1"
+  },
+  {
+    "file": "SolidWorks_180mm/180mm_外骨骼佩戴总装.SLDASM",
+    "bytes": 2414451,
+    "sha256": "c00ef9e2161075decc0c159f88925c6a73700b3562176d8d37e7344282223ffe"
+  },
+  {
+    "file": "人体模型许可.txt",
+    "bytes": 7048,
+    "sha256": "2f976aeae6ab25f75a68b01189b58e9be68baac37f1bad7ca34621a82084d835"
+  },
+  {
+    "file": "先看我_打开说明.txt",
+    "bytes": 1622,
+    "sha256": "73da96a0eca1b9ad057b8da8a2396151abc4eb50e0672cafd40b50eaf217dceb"
+  },
+  {
+    "file": "文件引用及尺寸校验.json",
+    "bytes": 4503,
+    "sha256": "847069dfebcfea16df18a06634d5d0f6a1538f8eee1a1c14281bdf6e95b3039f"
+  }
+]

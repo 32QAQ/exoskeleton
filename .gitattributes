@@ -1,0 +1,9 @@
+# Preserve original bytes so model/export manifests survive a checkout.
+* -text
+*.stl binary
+*.STL binary
+*.SLDASM binary
+*.SLDPRT binary
+*.glb binary
+*.bin binary
+*.png binary

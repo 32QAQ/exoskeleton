@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>RDK X5 · 三维实机联动</title><link rel="icon" href="/favicon.svg"><link rel="stylesheet" href="./robot.css"></head>
+<body>
+<div id="view" aria-label="真实 URDF 机械臂与人体三维视图"></div>
+<div class="viewport-hint"><span id="source-badge">实机反馈 → 模型</span><span>拖动旋转 · 滚轮缩放</span></div>
+<aside>
+  <a class="back" href="/">← 电机工作台</a><div class="eyebrow">RDK X5 / URDF / 180 MM</div>
+  <h1>三维实机联动</h1><p class="intro">真实结构、实时编码器，让模型随实物运动。</p>
+  <div class="row"><button id="single" class="active">左臂</button><button id="right-arm">右臂</button><button id="dual">双臂</button></div>
+  <label class="toggle"><input type="checkbox" id="auto-arm" checked>按已连接手臂自动选择</label>
+  <div class="row source"><button id="live-source" class="active">实机跟随</button><button id="offline-source">离线预览</button></div>
+  <div id="connection-status" role="status">正在连接状态接口…</div>
+  <section class="calibration-card" aria-label="实机自动减阻">
+    <h2>实机自动减阻</h2>
+    <p>进入实机跟随后，自动启用所选手臂的在线关节。双臂同位置共用固定参数；编码器判向，无重力补偿。</p>
+    <p>持续 / 起步（N·m）：肩 1：0.20 / 0.25；肩 2：0.25 / 0.30；肘：0.15 / 0.20；腕：0.10 / 0.20。起步均为 100 ms。</p>
+    <div class="row"><button id="live-drag-start">启用固定减阻</button><button id="live-drag-stop">停止减阻</button></div>
+    <p id="live-drag-status" role="status">等待在线映射电机…</p>
+    <p>离线预览、离开页面或连接中断时停止。主动停止或故障后需重新启用；校准期间暂停。</p>
+    <p>C++ 本地高频减阻：四轴目标 500 Hz，八轴同总线目标 250 Hz。每次起步或反向需连续同向 100 ms 才助力；消抖期间力矩为零，确认后连续减阻。起步补偿另有最长 100 ms 窗口。</p>
+  </section>
+  <section id="calibration-pane" class="calibration-card" aria-label="垂臂零位校准">
+    <h2>垂臂零位校准</h2>
+    <p>双臂伸直、贴近身体两侧，竖直向下；手腕保持平直。先查看示范，再手动摆好实物。</p>
+    <button id="preview-calibration" class="full">查看伸直向下姿势</button>
+    <label class="calibration-scope">校准范围<select id="calibration-scope" aria-label="校准范围"><option value="left">左臂</option><option value="right">右臂</option><option value="both">双臂</option></select></label>
+    <p id="calibration-targets"></p>
+    <label class="toggle"><input type="checkbox" id="calibration-confirm">所选手臂已摆好姿势并保持静止</label>
+    <button id="calibrate-zero" class="full" disabled>设为电机零位并保存</button>
+    <p id="calibration-status" role="status">连接全部所选电机后可执行。校准写入当前位置零位，模型同步到垂臂姿势。</p>
+    <div id="calibration-results"></div>
+  </section>
+  <div id="live-pane">
+    <div class="row"><button id="live-connect">连接 / 扫描电机</button><button id="capture-reference" disabled>对齐在线轴参考</button></div>
+    <p>将实物摆到 URDF 的佩戴姿态后记录参考。未对齐时，使用首次读数进行相对运动预览。</p>
+    <p id="live-scope"></p><div id="live-joints"></div><p>只按所选手臂的映射联动，其他 ID 不参与。</p>
+    <details id="mapping-details"><summary>逐 ID 映射与方向校准</summary>
+      <p>左臂 1 / 2 / 3 / 4，右臂 6 / 7 / 8 / 9。5、10 不参与。方向与倍率需对照实物确认。倍率指反馈端角度 / 关节角度，不再乘电机内置减速比。</p>
+      <div id="mapping"></div><button id="save-mapping" class="full">保存显示映射</button>
+    </details>
+    <p id="live-message" role="status">实机跟随自动提供减阻力矩；离线预览仅显示。垂臂校准会写入并保存所选电机零位。</p>
+  </div>
+  <div id="offline-pane" hidden>
+    <div class="row drive"><button id="human-drive">人体驱动</button><button id="motor-drive" class="active">关节角度</button></div>
+    <div class="flow"><span id="flow-source">电机角度</span><b>→</b><span id="flow-target">人体跟随</span></div>
+    <div class="row side"><button id="left" class="active">控制左臂</button><button id="right">控制右臂</button></div>
+    <div id="side-caption">左臂 · 调整关节角度</div><div id="joints"></div><div class="readout" id="readout"></div>
+    <div class="row presets"><button data-preset="raise">抬臂示意</button><button data-preset="bend">屈肘示意</button></div>
+    <button data-preset="down" class="full">伸直并拢 · 竖直向下</button>
+    <button id="reset" class="full">恢复全部佩戴姿态</button>
+  </div>
+  <details><summary>被动滑台与显示</summary>
+    <p>滑台无编码器，本页位移是手动设置或几何估计，不是实测。当前编辑 <span id="slide-side">左臂</span>。</p>
+    <div class="row side"><button id="slide-left">左侧滑台</button><button id="slide-right">右侧滑台</button></div>
+    <label class="toggle"><input type="checkbox" id="auto-slide">滑台几何跟随示意</label><div id="slide-control"></div>
+    <div class="row"><button data-view="overall">整体</button><button data-view="front">正面</button><button data-view="side">外侧</button></div>
+    <div class="toggles"><label><input id="human" type="checkbox" checked>人体参考</label><label><input id="axes" type="checkbox">关节轴</label></div>
+    <p>人体按角度近似跟随；URDF 使用虚拟佩戴连接，不含软组织、绑带或动力学。离线滑块范围用于观察，不代表实物限位。</p>
+    <div class="downloads"><a href="./single_arm_180.urdf" download>单臂 URDF</a><a href="./dual_arm_180.urdf" download>双臂 URDF</a></div>
+  </details>
+</aside>
+<div id="status" role="status">正在载入真实结构与人体参考…</div>
+<script type="module" src="./viewer.mjs"></script>
+</body></html>

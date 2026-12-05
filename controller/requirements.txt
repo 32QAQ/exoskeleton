@@ -1,0 +1,2 @@
+# Runtime on RDK: Python 3.10+ standard library only.
+# Tests (optional): pytest>=7,<9
